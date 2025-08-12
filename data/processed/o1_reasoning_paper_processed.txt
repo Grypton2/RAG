@@ -1,0 +1,1874 @@
+Original file: o1_reasoning_paper.pdf
+Word count: 17669
+Page count: 29
+--------------------------------------------------
+
+arXiv:2412.14605v1 [math.RA] 19 Dec 2024
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA
+AND INDUCED PERM BIALGEBRAS
+BO HOU AND ZHANPENG CUI
+Abstract. We establish a bialgebra theory for averaging algebras, called averaging antisymmetric
+inﬁnitesimal bialgebras by generalizing the study of antisymmetric inﬁnitesimal bialgebras to the
+context of averaging algebras. They are characterized by double constructions of averaging Frobe-
+nius algebras as well as matched pairs of averaging algebras. Antisymmetric solutions of the Yang-
+Baxter equation in averaging algebras provide averaging antisymmetric inﬁnitesimal bialgebras. The
+notions of an O-operator of an averaging algebra and an averaging dendriform algebra are introduced
+to construct antisymmetric solutions of the Yang-Baxter equation in an averaging algebra and hence
+averaging antisymmetric inﬁnitesimal bialgebras. Moreover, we introduce the notion of factorizable
+averaging antisymmetric inﬁnitesimal bialgebras and show that a factorizable averaging antisymmet-
+ric inﬁnitesimal bialgebra leads to a factorization of the underlying averaging algebra. We establish
+a one-to-one correspondence between factorizable averaging antisymmetric inﬁnitesimal bialgebras
+and symmetric averaging Frobenius algebras with a Rota-Baxter operator of nonzero weight. Finally,
+we apply the study of averaging antisymmetric inﬁnitesimal bialgebras to perm bialgebras, extending
+the construction of perm algebras from commutative averaging algebras to the context of bialgebras,
+which is consistent with the well constructed theory of perm bialgebras.
+Contents
+1.
+Introduction
+2.
+Averaging algebras and their bimodule
+3.
+Averaging antisymmetric inﬁnitesimal bialgebras
+3.1.
+Matched pairs of averaging algebras
+3.2.
+Double constructions of averaging Frobenius algebras
+3.3.
+Averaging antisymmetric inﬁnitesimal bialgebras
+4.
+Coboundary averaging antisymmetric inﬁnitesimal bialgebras
+4.1.
+Coboundary averaging ASI bialgebras and Yang-Baxter equation
+4.2.
+O-operators of averaging algebras
+4.3.
+Averaging dendriform algebras
+5.
+Factorizable averaging antisymmetric inﬁnitesimal bialgebras
+6.
+Perm bialgebras via commutative and cocommutative averaging ASI bialgebras
+6.1.
+Induced matched pairs and induced Manin triples of perm algebras
+6.2.
+Induced perm bialgebras and solutions of Yang-Baxter equation
+References
+1. Introduction
+The notion of averaging operator was ﬁrst implicitly studied by Reynolds in the turbulence the-
+ory of ﬂuid dynamics [26]. Kamp´e de F´eriet introduced explicitly the averaging operator in the
+2010 Mathematics Subject Classiﬁcation. 17A30, 17D25, 18G60, 17A36, 16E40.
+Key words and phrases. averaging algebras, averaging antisymmetric inﬁnitesimal bialgebra, factorizable averaging
+antisymmetric inﬁnitesimal bialgebra, Yang-Baxter equation, perm bialgebras, O-operator.
+BO HOU AND ZHANPENG CUI
+context of turbulence theory and functional analysis [17, 22]. Moy investigated averaging oper-
+ators from the viewpoint of conditional expectation in probability theory [23]. Kelley and Rota
+studied the role of averaging operators in Banach algebras [19, 27]. The algebraic study on averag-
+ing operators began in [7]. Cao constructed explicitly free unitary commutative averaging algebras
+and discovered the Lie algebra structures induced naturally from averaging operators. In [24], Guo
+and Pei studied averaging operators from an algebraic and combinatorial point of view, and con-
+structed free nonunital averaging algebras in terms of a class of bracketed words called averaging
+words. In [14], Gao and Zhang contain an explicit construction of free unital averaging algebras in
+terms of bracketed polynomials and the main tools were rewriting systems and Gr¨obner-Shirshov
+bases. The averaging operators attract much attention also because of their closely connected with
+Reynolds operators, symmetric operators and Rota-Baxter operators [6, 13, 30].
+An averaging algebra is an algebra with an averaging operator. In recent years, the properties
+of averaging algebra have been widely studied. Sheng, Tang and Zhu studied embedding tensors
+(another name of averaging operators in physics) for Lie algebras and they construct a cohomology
+theory for such operators on Lie algebras using derived brackets as a main tool [28]. In [31, 9, 11]
+the authors study the cohomological theory, homotopy theory and non-abelian extensions for aver-
+aging associative algebras. The averaging operators on various algebraic structures and the induced
+structures have been studied in [10]. The aim of this paper is to develop a bialgebra theory for
+averaging (associative) algebras and get some applications. The notion of averaging antisymmetric
+inﬁnitesimal bialgebras is introduced. Some special averaging antisymmetric inﬁnitesimal bialge-
+bras are studied. As an application, we generalize the typical construction of perm algebras from
+averaging algebras to the context of bialgebras.
+A bialgebra structure consists of an algebra structure and a coalgebra structure coupled by cer-
+tain compatibility conditions. Such structures have connections with other structures arising from
+mathematics and physics. Lie bialgebras are the algebra structures of Poisson-Lie groups and play
+an important role in the study of quantized universal enveloping algebras [12, 8]. Antisymmetric
+inﬁnitesimal bialgebras for associative algebras were introduced by Bai in order to establish the
+connection with the double constructions of Frobenius algebras and matched pairs of associative
+algebras in [2]. In this paper, we establish a bialgebra theory for averaging associative algebras,
+called averaging antisymmetric inﬁnitesimal bialgebras, by extending the study of antisymmetric
+inﬁnitesimal bialgebras in [2] to the context of averaging algebras. Explicitly, averaging antisym-
+metric inﬁnitesimal bialgebras are characterized equivalently by matched pairs of averaging alge-
+bras and double constructions of averaging Frobenius algebras, as the generalizations of matched
+pairs of algebras and double constructions of Frobenius algebras respectively to the context of aver-
+aging algebras. The coboundary cases lead to introduce the notion of β-Yang-Baxter equation in an
+averaging algebra, whose antisymmetric solutions are used to construct averaging antisymmetric
+inﬁnitesimal bialgebras. The notions of O-operators of averaging algebras and averaging dendri-
+form algebras are introduced to construct antisymmetric solutions of the β-Yang-Baxter equation
+in averaging algebras and hence give rise to averaging antisymmetric inﬁnitesimal bialgebras. We
+summarize these results in the following diagram:
+double constructions
+of averaging
+Frobenius algebras
+O
+averaging
+dendriform algebras
+O-operators of
+averaging algebras
+o
+anytisymmetric
+solutions of YBE
+o
+/ averaging antisymmetric
+inﬁnitesimal bialgebras
+matched pairs
+of averaging
+algebras
+o
+Quasitriangular Lie bialgebras and triangular Lie bialgebras are important Lie bialgebras classes.
+Another important Lie bialgebras are factorizable Lie bialgebras, which is introduced in [25]. Fac-
+torizable Lie bialgebras are used to establish the relation between classical r-matrices and certain
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+factorization problems in Lie algebras. Recently, factorizable Lie bialgebras and factorizable an-
+tisymmetric inﬁnitesimal bialgebras have been further studied in [20, 29]. Here we study factor-
+izable averaging antisymmetric inﬁnitesimal bialgebras. We show that the factorizable averaging
+antisymmetric inﬁnitesimal bialgebras give rise to a natural factorization of the underlying aver-
+aging algebras. The importance of factorizable averaging antisymmetric inﬁnitesimal bialgebras
+in the study of averaging antisymmetric inﬁnitesimal bialgebras can also be observed from the
+fact that the double space of an arbitrary averaging antisymmetric inﬁnitesimal bialgebras admits a
+factorizable averaging antisymmetric inﬁnitesimal bialgebra structure.
+Furthermore, as an application, we construct perm bialgebras from some special averaging anti-
+symmetric inﬁnitesimal bialgebras. We have studied a bialgebra theory for perm algebras in [16],
+also see [21]. For any commutative averaging algebra, the averaging operator induces a perm alge-
+bra structure on the original vector space. It is natural to consider extending such a relationship to
+the context of bialgebras. We establish the explicit relationships between averaging antisymmetric
+inﬁnitesimal bialgebras and the induced perm bialgebras, as well as the equivalent interpretation in
+terms of the corresponding Manin triples and matched pairs. We show that a solution β-YBE in a
+commutative averaging algebra is also a solution of YBE in the induced perm algebra under certain
+conditions.
+The paper is organized as follows. In Section 2, we recall some facts on averaging algebras and
+bimodules over averaging algebras. In Section 3, we give the general notions of matched pairs
+of averaging algebras, double construction of averaging Frobenius algebras and averaging anti-
+symmetric inﬁnitesimal bialgebras. Whenever the underlying linear spaces of the two averaging
+algebras are dual to each other, their equivalence is interpreted. In Section 4, we consider a special
+class of averaging antisymmetric inﬁnitesimal bialgebras, the coboundary averaging antisymmetric
+inﬁnitesimal bialgebras. This study also leads to the introduction of the Yang-Baxter equation in an
+averaging algebra, whose antisymmetric solutions give averaging antisymmetric inﬁnitesimal bial-
+gebras. We also introduce the notions of O-operators of averaging algebras and averaging dendri-
+form algebras, and give constructions of antisymmetric solutions of the Yang-Baxter equation in an
+averaging algebra from these structures. In Section 5, we introduce the notion of factorizable aver-
+aging antisymmetric inﬁnitesimal bialgebras and show that a factorizable averaging antisymmetric
+inﬁnitesimal bialgebra leads to a factorization of the underlying averaging algebra. We establish a
+one-to-one correspondence between factorizable averaging antisymmetric inﬁnitesimal bialgebras
+and symmetric averaging Frobenius algebras with a Rota-Baxter operator of nonzero weight. In
+Section 6, proceeding from the typical construction of perm algebras from commutative averaging
+algebras, we construct perm bialgebras from commutative and cocommutative averaging antisym-
+metric inﬁnitesimal bialgebras. The explicit relationships between them, as well as the equivalent
+interpretation in terms of the corresponding Manin triples and matched pairs, are established.
+Throughout this paper, we ﬁx k a ﬁeld and characteristic zero. All the vector spaces and algebras
+are of ﬁnite dimension over k, and all tensor products are also taking over k.
+2. Averaging algebras and their bimodule
+In this section, we recall the background on averaging algebras and bimodules over averaging
+algebras, for that details, see [9, 31].
+Deﬁnition 2.1. Let (A, ·) be an associative algebra. An averaging operator on A is a linear map
+α : A →A such that
+α(a1)α(a2) = α(α(a1)a2) = α(a1α(a2)),
+for all a1, a2 ∈A. A triple (A, ·, α) consisting of an associative algebra A and an averaging operator
+α : A →A is called an averaging (associative) algebra. We often denote this averaging algebra by
+(A, α) for simply.
+BO HOU AND ZHANPENG CUI
+Given two averaging algebras (A, α) and (A′, α′), a homomorphism of averaging algebras from
+(A, α) to (A′, α′) is a homomorphism of algebras f : A →A′ satisfying f α = α′ f . A homomor-
+phism f : (A, α) →(A′, α′) is said to be an isomorphism if f is a bijection. A subalgebra B of
+associative algebra A with a linear map β : B →B is called a subalgebra of averaging algebras
+(A, α) if β is just the restriction of α on B.
+Example 2.2. (i) Let A = k{e} be a 1-dimensional associative algebra. Note that any scalar
+multiple transformation on A is an averaging operator, we get that every linear map α : A →A is
+an averaging operator.
+(ii) Let A = k{e1, e2} be a 2-dimensional associative algebra with non-zero product e1e2 = e1 and
+e2e2 = e2. Then, up to isomorphism, all the non-zero averaging operators are given by
+(a) α(e1) = 0, α(e2) = e1;
+(b) α(e1) = 0, α(e2) = e2;
+(c) α(e1) = 0, α(e2) = e2 + ae1, 0 , a ∈k;
+(d) α(e1) = e1, α(e2) = e2.
+Example 2.3. Let (A, α) be an averaging algebra. We deﬁne two new binary operations •, ⋆:
+A ⊗A →A by
+a1 • a2 = α(a1)a2,
+and
+a1 ⋆a2 = a1α(a2),
+for all a1, a2 ∈A, then A1 = (A, •) and A2 = (A, ⋆) are associative algebras, (A1, α) and (A2, α) are
+averaging algebras, and (A, •, ⋆) is a dialgebra [1].
+Deﬁnition 2.4. A (left) perm algebra is a vector space P with a bilinear operation (p1, p2) 7→p1p2,
+such that p1(p2p3) = (p1p2)p3 = (p2p1)p3, for any p1, p2, p3 ∈P.
+Clearly, perm algebra is a special class of associative algebra. An averaging algebra is called
+commutative if it as an associative algebra is commutative. We can construct perm algebras from
+commutative averaging algebras.
+Proposition 2.5. For any commutative averaging algebra (A, α), we have a perm algebra (A, •),
+where the product • is deﬁned in Example 2.3.
+Let A be an associative algebra, M be a vector space. M is called a bimodule over A, if there are
+linear maps l, r : A →Endk(M), such that (a1a2)m = a1(a2m), a1(ma2) = (a1m)a2 and m(a1a2) =
+(ma1)a2, for any a1, a2 ∈A and m ∈M, where a1m := l(a1)(m) and ma1 := r(a1)(m). We denote this
+bimodule by (M, l, r). Clearly, for any associative algebra A, (A, lA, rA) is a bimodule over itself,
+where lA(a1)a2 = a1a2 and rA(a1)a2 = a2a1.
+Deﬁnition 2.6. Let (A, α) be an averaging algebra. A bimodule (M, l, r, β) over the averaging
+algebra (A, α) is a bimodule (M, l, r) over associative algebra A endowed with an operator β :
+M →M, such that for any a ∈A, m ∈M, the following equalities hold:
+l(α(a))(β(m)) = β(l(α(a))(m)) = β(l(a)(β(m))),
+(2.1)
+r(α(a))(β(m)) = β(r(α(a))(m)) = β(r(a)(β(m))).
+(2.2)
+Given two bimodules (M, β) and (N, β′) over averaging algebra (A, α), a homomorphism from
+(M, β) and (N, β′) is a bimodule homomorphism f : M →N over associative A such that f β = β′ f .
+If the homomorphism f : (M, β) →(N, β′) is a bijection, we call that f is an isomorphism, and
+(M, β) and (N, β′) are isomorphic. The averaging algebra (A, α) itself is naturally a bimodule over
+itself, called the regular bimodule. For general bimodule over averaging algebra, we have the
+following proposition.
+Proposition 2.7. Let (A, α) be an averaging algebra, M be a vector space, l, r : A →Endk(M) and
+β : M →M be linear maps. Then A ⊕M with the multiplication
+(a1, m1)(a2, m2) =  a1a2, l(a1)(m2) + r(a2)(m1),
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+and linear map α ⊕β : A ⊕M →A ⊕M, (a, m) 7→(α(a), β(m)), for any (a, m), (a1, m1), (a2, m2) ∈
+A ⊕M, is an averaging algebra if and only if (M, l, r, β) is a bimodule over (A, α). This averaging
+algebra structure on A ⊕M is called the semidirect product of (A, α) by bimodule (M, β), and
+denoted by (A ⋉M, α ⊕β).
+Let V be a vector space. Denote the standard pairing between the dual space V∗and V by
+⟨−, −⟩:
+V∗⊗V →k,
+⟨ξ, v⟩:= ξ(v),
+for any ξ ∈V∗and v ∈V. Let V, W be two vector spaces. For a linear map ϕ : V →W, the
+transpose map ϕ∗: W∗→V∗is deﬁned by
+⟨ϕ∗(ξ), v⟩:= ⟨ξ, ϕ(v)⟩,
+for any v ∈V and ξ ∈W∗. Let A be an associative algebra and V be a vector space. For a linear
+map ψ : A →Endk(V), the linear map ψ∗: A →Endk(V∗) is deﬁned by
+⟨ψ∗(a)(ξ), v⟩:= ⟨ξ, ψ(a)(v)⟩,
+for any a ∈A, v ∈V, ξ ∈V∗. That is, ψ∗(a) = ψ(a)∗for all a ∈A. It is easy to see that, for each
+bimodule (M, l, r) over associative algebra A, the triple (M∗, r∗, l∗) is again a bimodule over A.
+Proposition 2.8. Let (A, α) be an averaging algebra, (M, l, r) be a bimodule over associative alge-
+bra A, and β : M →M be a linear maps. Then the quadruple (M∗, r∗, l∗, β∗) is a bimodule over the
+averaging algebra (A, α) if and only if (M, l, r, β) is a bimodule over (A, α).
+Proof. By the deﬁnition of bimodule over an averaging algebra, we get (M∗, r∗, l∗, β∗) is a bimodule
+over (A, α) if and only if
+(i) l∗(α(a))(β∗(ξ)) = β∗(l∗(α(a))(ξ)) = β∗(l∗(a)(β∗(ξ))), and
+(ii) r∗(α(a))(β∗(ξ)) = β∗(r∗(a)(β∗(ξ))) = β∗(r∗(α(a))(ξ)),
+for any a ∈A and ξ ∈M∗. Note that l∗(α(a))β∗−β∗l∗(α(a)) = (βl(α(a))−l(α(a))β)∗and l∗(α(a))β∗−
+β∗l∗(a)β∗= (βl(α(a)) −βl(a)β)∗, we get (i) holds if and only if Eq. (2.1) holds. Similarly, we also
+have (ii) holds if and only if Eq. (2.2) holds. Thus the conclusion follows.
+Thus, for an averaging algebra (A, α), the quadruple (A∗, r∗
+A, l∗
+A, α∗) is a bimodule over (A, α),
+which is called the coregular bimodule.
+3. Averaging antisymmetric infinitesimal bialgebras
+In this section, we introduce the notions of a double construction of averaging Frobenius alge-
+bra and an averaging antisymmetric inﬁnitesimal bialgebra, and give their equivalence in terms of
+matched pairs of averaging algebras.
+3.1. Matched pairs of averaging algebras. We ﬁrst recall the concept of a matched pair of asso-
+ciative algebras.
+Deﬁnition 3.1. A matched pair of associative algebras consists of two associative algebras A, B,
+and linear maps lA, rA : A →Endk(B) and lB, rB : B →Endk(A), such that (A ⊕B, ∗) is also an
+associative algebra, where ∗is deﬁned by
+(a1, b1) ∗(a2, b2) =
+a1a2 + lB(b1)(a2) + rB(b2)(a1),
+b1b2 + lA(a1)(b2) + rA(a2)(b1)
+for all a1, a2 ∈A and b1, b2 ∈B. The matched pair is denoted by (A, B, lA, rA, lB, rB) and the resulting
+algebra is denoted by A ⊲⊳B.
+For a matched pair of associative algebras (A, B, lA, rA, lB, rB), it is easy to see that (A, lB, rB) is a
+bimodule over B and (B, lA, rA) is a bimodule over A.
+Deﬁnition 3.2. Let (A, α) and (B, β) be two averaging algebras. Suppose that lA, rA : A →Endk(B)
+and lB, rB : B →Endk(A) are linear maps. If the following conditions are satisﬁed:
+BO HOU AND ZHANPENG CUI
+(i) (A, lB, rB, α) is a bimodule over averaging algebra (B, β);
+(ii) (B, lA, rA, β) is a bimodule over averaging algebra (A, α);
+(iii) (A, B, lA, rA, lB, rB) is a matched pair of associative algebras,
+then ((A, α), (B, β), lA, rA, lB, rB) is called a matched pair of averaging algebras.
+Proposition 3.3. Let (A, α) and (B, β) be two averaging algebras. Suppose that (A, B, lA, rA, lB, rB)
+is a matched pair of associative algebras. Then (A ⊲⊳B, α⊕β) is an averaging algebra if and only if
+((A, α), (B, β), lA, rA, lB, rB) is a matched pair of averaging algebras. Further, any averaging algebra
+whose underlying vector space is the linear direct sum of two averaging subalgebras is obtained
+from a matched pair of these two averaging subalgebras.
+Proof. Suppose that ((A, α), (B, β), lA, rA, lB, rB) is a matched pair of averaging algebras. Then, for
+any a1, a2 ∈A, b1, b2 ∈B, we have
+(α ⊕β)(a1, b1) ∗(α ⊕β)(a2, b2) =
+α(a1)α(a2) + lB(β(b1))(α(a2)) + rB(β(b2))(α(a1)),
+β(b1)β(b2) + lA(α(a1))(β(b2)) + rA(α(a2))(β(b1))
+(α ⊕β)((α ⊕β)(a1, b1) ∗(a2, b2)) =
+α(α(a1)a2) + α(lB(β(b1))(a2)) + α(rB(b2)(α(a1))),
+β(β(b1)b2) + β(lA(α(a1))(b2)) + β(rA(a2)(β(b1)))
+(α ⊕β)((a1, b1) ∗(α ⊕β)(a2, b2)) =
+α(a1α(a2)) + α(lB(b1)(α(a2))) + α(rB(β(b2))(a1)),
+β(b1β(b2)) + β(lA(a1)(β(b2))) + β(rA(α(a2))(b1))
+Since (A, lB, rB, α) is a bimodule over (B, β) and (B, lA, rA, β) is a bimodule over (A, α), we get
+(α⊕β)(a1, b1)∗(α⊕β)(a2, b2) = (α⊕β)((α⊕β)(a1, b1)∗(a2, b2)) = (α⊕β)((a1, b1)∗(α⊕β)(a2, b2)).
+Thus, α ⊕β is an averaging operator on A ⊲⊳B, and so that, (A ⊲⊳B, α ⊕β) is an averaging algebra.
+Conversely, if α ⊕β is an averaging operator on A ⊲⊳B, i.e., (α ⊕β)(a1, b1) ∗(α ⊕β)(a2, b2) =
+(α⊕β)((α⊕β)(a1, b1)∗(a2, b2)) = (α⊕β)((a1, b1)∗(α⊕β)(a2, b2)), for any a1, a2 ∈A and b1, b2 ∈B.
+From the above calculation, taking a1 = b2 = 0 and a2 = b1 = 0 in the above equation respectively,
+we get that (A, lB, rB, α) is a bimodule over (B, β) and (B, lA, rA, β) is a bimodule over (A, α). Hence,
+((A, α), (B, β), lA, rA, lB, rB) is a matched pair of averaging algebras. Finally, the second part follows
+straightforwardly.
+3.2. Double constructions of averaging Frobenius algebras. We recall the concept of a double
+construction of Frobenius algebra [2].
+Deﬁnition 3.4. Let B(−, −) be a bilinear form on an associative algebra A.
+- B(−, −) is called nondegenerate if B(a1, a2) = 0 for any a2 ∈A, then a1 = 0;
+- B(−, −) is called invariant if B(a1a2, a3) = B(a1, a2a3), for any a1, a2, a3 ∈A;
+- B(−, −) is called symmetric if B(a1, a2) = B(a2, a1), for any a1, a2 ∈A.
+A Frobenius algebra (A, B) is an associative algebra A with a nondegenerate invariant bilinear
+form B(−, −). A Frobenius algebra (A, B) is called symmetric if B(−, −) is symmetric.
+Let A be an associative algebra. Suppose that there is an associative algebra structure · on its dual
+space A∗and an associative algebra structure ∗on the direct sum A ⊕A∗of the underlying vector
+spaces A and A∗, which contains both A and A∗as subalgebras. Then the associative algebra is just
+the associative algebra A ⊲⊳A∗, corresponding to the matched pair (A, A∗, r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗). Deﬁne a
+bilinear form on A ⊕A∗by
+Bd
+(a1, ξ1), (a2, ξ2) := ⟨ξ2, a1⟩+ ⟨ξ1, a2⟩,
+for any a1, a2 ∈A and ξ1, ξ2 ∈A∗. If (A ⊕A∗, Bd) is a symmetric Frobenius algebra, then it is called
+a double construction of Frobenius algebra associated to A and A∗, and denoted by (A ⊲⊳A∗, Bd).
+We extend these notions to the context of averaging algebras.
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+Deﬁnition 3.5. An averaging Frobenius algebra is a triple (A, α, B), where (A, α) is an averaging
+algebra and (A, B) is a Frobenius algebra. It is called symmetric if the bilinear form B(−, −) is
+symmetric. A linear map ˆα : A →A is called the adjoint linear operator of α under the nondegen-
+erate bilinear form B(−, −), if
+B(α(a1), a2) = B(a1, ˆα(a2)),
+for any a1, a2 ∈A.
+Proposition 3.6. Let (A, α, B) be a symmetric averaging Frobenius algebra, and ˆα be the adjoint
+of α with respect to B(−, −). Then, (A∗, r∗
+A, l∗
+A, ˆα∗) is a bimodule over the averaging algebra (A, α),
+and as bimodules over (A, α), (A, lA, rA, α) and (A∗, r∗
+A, l∗
+A, ˆα∗) are isomorphic. Moreover, let (A, α)
+be an averaging algebra, and β : A →A be a linear map. If (A∗, r∗
+A, l∗
+A, β∗) is a bimodule over
+(A, α), and it is isomorphic to the regular bimodule (A, lA, rA, α), then there exists a nondegenerate
+invariant bilinear form B on A such that β = ˆα.
+Proof. First, suppose that (A, α, B) is a symmetric averaging Frobenius algebra. For any a1, a2,
+a3 ∈A, note that
+B(α(a1)ˆα(a2), a3) = B(α(a3α(a1)), a2),
+B(ˆα(α(a1)a2), a3) = B(α(a3)α(a1), a2),
+B(ˆα(a1 ˆα(a2)), a3) = B(α(α(a3)a1), a2),
+we get l(α(a1))(ˆα(a2)) = ˆα(l(α(a1))(a2)) = ˆα(l(a1)(ˆα(a2))). Similarly, we have r(α(a1))(ˆα(a2)) =
+ˆα(r(α(a1))(a2)) = ˆα(r(a1)(ˆα(a2))). Thus, (A, lA, rA, ˆα) is a bimodule over (A, α). By Proposition
+2.8, we get (A∗, r∗
+A, l∗
+A, ˆα∗) is a bimodule over (A, α).
+Deﬁne a linear map ϕ : A →A∗by
+ϕ(a1)(a2) = B(a1, a2),
+for any a1, a2 ∈A. Then, ϕ is a linear isomorphism. Moreover, for any a1, a2, a3 ∈A, we have
+⟨ϕ(lA(a1)(a2)), a3⟩= B(a1a2, a3) = ⟨ϕ(a2), a3a1⟩= ⟨r∗
+A(a1)(ϕ(a2)), a3⟩,
+⟨ϕ(rA(a1)(a2)), a3⟩= B(a2a1, a3) = ⟨ϕ(a2), a1a3⟩= ⟨l∗
+A(a1)(ϕ(a2)), a3⟩,
+⟨ϕ(α(a1)), a2⟩= B(α(a1), a2) = B(a1, ˆα(a2)) = ⟨ˆα∗(ϕ(a1)), a2⟩.
+Hence, ϕ is an isomorphism.
+Second, suppose that ϕ : A →A∗is the isomorphism from (A, lA, rA, α) to (A∗, r∗
+A, l∗
+A, β∗). Deﬁne
+a bilinear form B(−, −) on A by
+B(a1, a2) := ⟨ϕ(a1), a2⟩,
+for any a1, a2 ∈A. Then by a similar argument as above, we show that B(−, −) is a nondegenerate
+invariant bilinear form on A such that β = ˆα.
+Deﬁnition 3.7. Let (A, ·, α) be an averaging algebra. Suppose that there is a linear map β : A →A
+and a bilinear map ·′ : A∗⊗A∗→A∗such that (A∗, ·′, β∗) is an averaging algebra. A double
+construction of averaging Frobenius algebra associated to (A, ·, α) and (A∗, ·′, β∗) is a double con-
+struction of Frobenius algebra (A ⊲⊳A∗, Bd) associated to A and A∗such that (A ⊲⊳A∗, α ⊕β∗) is an
+averaging algebra, which is denoted by (A ⊲⊳A∗, α ⊕β∗, Bd).
+Lemma 3.8. Let (A ⊲⊳A∗, α ⊕β∗, Bd) be a double construction of averaging Frobenius algebra
+associated to (A, ·, α) and (A∗, ·′β∗). Then,
+(i) The adjoint [
+α ⊕β∗of α⊕β∗with respect to Bd(−, −) is β⊕α∗, and (A⊕A∗, lA⊲⊳A∗, rA⊲⊳A∗, β⊕α∗)
+is a bimodule over (A ⊲⊳A∗, α ⊕β∗);
+(ii) (A, lA, rA, β) is a bimodule over (A, α);
+(iii) (A∗, lA∗, rA∗, α∗) is a bimodule over (A∗, β∗).
+BO HOU AND ZHANPENG CUI
+Proof. (i) For any a1, a2 ∈A and ξ1, ξ2 ∈A∗, we have
+Bd((α ⊕β∗)(a1, ξ1), (a2, ξ2)) = ⟨α(a1), ξ2⟩+ ⟨a2, β∗(ξ1)⟩
+= ⟨a1, α∗(ξ2)⟩+ ⟨β(a2), ξ1⟩= Bd((a1, ξ1), (β ⊕α∗)(a2, ξ2)).
+That is to say, the adjoint of α ⊕β∗with respect to Bd is β ⊕α∗. Moreover, by Proposition 3.6, we
+get (A ⊕A∗, lA⊲⊳A∗, rA⊲⊳A∗, β ⊕α∗) is a bimodule over (A ⊲⊳A∗, α ⊕β∗).
+(ii) and (iii) Since (A ⊕A∗, lA⊲⊳A∗, rA⊲⊳A∗, β ⊕α∗) is a bimodule over (A ⊲⊳A∗, α ⊕β∗), for any
+a1, a2 ∈A and ξ1, ξ2 ∈A∗, we have
+(α(a1), β∗(ξ1)) ∗(β(a2), α∗(ξ2)) = (β ⊕α∗) (α(a1), β∗(ξ1)) ∗(a2, ξ2)
+= (β ⊕α∗) (a1, ξ1) ∗(β(a2), α∗(ξ2),
+(β(a2), α∗(ξ2)) ∗(α(a1), β∗(ξ1)) = (β ⊕α∗) (a2, ξ2) ∗(α(a1), β∗(ξ1)
+= (β ⊕α∗) (β(a2), α∗(ξ2)) ∗(a1, ξ1).
+Taking ξ1 = ξ2 = 0 in the above equations, we get that (A, lA, rA, β) is a bimodule over (A, α), and
+taking a1 = a2 = 0, we get that (A∗, lA∗, rA∗, α∗) is a bimodule over (A∗, β∗).
+Proposition 3.9. Let (A, ·, α) be an averaging algebra. Suppose that there is a linear map β : A →
+A and a bilinear map ·′ : A∗⊗A∗→A∗such that (A∗, ·′, β∗) is an averaging algebra. Then there
+is a double construction of averaging Frobenius algebra (A ⊲⊳A∗, α ⊕β∗, Bd) associated to (A, α)
+and (A∗, β∗) if and only if ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of averaging algebras.
+Proof. If (A ⊲⊳A∗, Bd) is a double construction of averaging Frobenius algebra associated to (A, α)
+and (A∗, β∗), by [2, Theorem 2.2.1], (A, A∗, r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of associative algebras.
+And by Lemma 3.8, (A∗, r∗
+A, l∗
+A, β∗) is a bimodule over (A, α) and (A, r∗
+A∗, l∗
+A∗, α) is a bimodule over
+(A∗, β∗), respectively. Hence ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of averaging algebras.
+Conversely, if ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of averaging algebras, by [2, Theo-
+rem 2.2.1] again, (A ⊲⊳A∗, Bd) is a Frobenius algebra. Moreover by Proposition 3.3, (A ⊲⊳A∗, α⊕β∗)
+is an averaging algebra. Hence (A ⊲⊳A∗, α⊕β∗, Bd) is a double construction of averaging Frobenius
+algebra associated to (A, α) and (A∗, β∗).
+3.3. Averaging antisymmetric inﬁnitesimal bialgebras. Recall that a coassociative coalgebra
+(A, ∆) is a vector space A with a linear map ∆: A →A ⊗A satisfying the coassociative law:
+(∆⊗id)∆= (id ⊗∆)∆.
+A coassociative coalgebra (A, ∆) is called cocommutative if ∆= τ∆, where τ : A ⊗A →A ⊗A is
+the ﬂip operator deﬁned by τ(a1 ⊗a2) := a2 ⊗a1 for all a1, a2 ∈A.
+Deﬁnition 3.10 ([2]). An antisymmetric inﬁnitesimal bialgebra or simply an ASI bialgebra is a
+triple (A, ·, ∆) consisting of a vector space A and linear maps · : A ⊗A →A and ∆: A →A ⊗A
+such that
+(i) (A, ·) is an associative algebra;
+(ii) (A, ∆) is a coassociative coalgebra;
+(iii) for any a1, a2 ∈A,
+∆(a1a2) = (rA(a2) ⊗id)∆(a1) + (id ⊗lA(a1))∆(a2),
+(3.1)
+ lA(a1) ⊗id −id ⊗rA(a1)∆(a2) = τ   id ⊗rA(a2) −lA(a2) ⊗id ∆(a1).
+(3.2)
+Deﬁnition 3.11. Let (A, ∆) be a coassociative coalgebra. A linear map β : A →A is called an
+averaging operator on (A, ∆) if (β ⊗β)∆= (β ⊗id)∆β = (id ⊗β)∆β.
+An averaging coalgebra is a triple (A, ∆, β), consisting of a coassociative coalgebra (A, ∆) and
+an averaging operator β : A →A. An averaging coalgebra (A, ∆, β) is called cocommutative if
+(A, ∆) is cocommutative.
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+The notion of an averaging coalgebra is the dualization of the notion of an averaging algebra, that
+is, (A, ∆, β) is an (cocommutative) averaging coalgebra if and only if (A∗, ∆∗, β∗) is an (commutative)
+averaging algebra, where ⟨∆∗(ξ1, ξ2), a⟩= ⟨ξ1 ⊗ξ2, ∆(a)⟩= P
+(a) ξ1(a(1))ξ1(a(1)) for any ξ1, ξ2 ∈A∗
+and a ∈A, if ∆(a) = P
+(a) a(1) ⊗a(2).
+Deﬁnition 3.12. An averaging antisymmetric inﬁnitesimal bialgebra or simply an averaging ASI
+bialgebra is a quadruple (A, ∆, α, β) satisfying
+- (A, ·, α) is an averaging algebra;
+- (A, ∆, β) is an averaging coalgebra;
+- (A, ·, ∆) is an ASI bialgebra;
+- (A, lA, rA, β) is a bimodule over (A, ·, α), and (A∗, lA∗, rA∗, α∗) is a bimodule over (A∗, ∆∗, β∗).
+An averaging ASI bialgebra (A, ∆, α, β) is called commutative and cocommutative if A is a commu-
+tative associative algebra and (A, ∆) is a cocommutative coassociative coalgebra.
+Example 3.13. (i) Let (A, α) be the 2-dimensional averaging algebra considered in Example 2.2,
+that is, A = k{e1, e2}, that non-zero product is given by e1e2 = e1, e2e2 = e2, and the averaging
+operator is given by α(e1) = 0 and α(e2) = e2. Now we deﬁne a comultiplication on A by ∆(e1) =
+e1 ⊗e1 and ∆(e2) = e2 ⊗e1, and deﬁne linear map β : A →A by β(e1) = e2 and β(e2) = 0. Then we
+get an averaging ASI bialgebra (A, ∆, α, β).
+(ii) Consider the 2-dimensional associative algebra (A = k{e1, e2}, ·), where the non-zero product
+is given by e1e1 = e1, e1e2 = e2 = e2e1. Deﬁne a linear map α : A →A by α(e1) = e1, α(e2) = 0.
+Then (A, α) is a commutative averaging algebra. Deﬁne a comultiplication on A by ∆(e1) = 0 and
+∆(e2) = e2 ⊗e2, and deﬁne linear map β : A →A by β(e1) = 0 and β(e2) = e2. Then we get a
+commutative and cocommutative averaging ASI bialgebra (A, ∆, α, β).
+Since the multiplication ∆∗of averaging algebra (A∗, β∗) is the dual of comultiplication ∆, we
+have the following lemma.
+Lemma 3.14. Let (A, ∆, β) be an averaging coalgebra, and α : A →A be a linear map. Then
+(A∗, lA∗, rA∗, α∗) is a bimodule over (A∗, ∆∗, β∗) if and only if for any
+(β ⊗α)∆= (β ⊗id)∆α = (id ⊗α)∆α,
+(α ⊗β)∆= (id ⊗β)∆α = (α ⊗id)∆α.
+Proof. First, by the deﬁnition, (A∗, lA∗, rA∗, α∗) is a bimodule over (A∗, β∗) if and only if
+β∗(ξ1) ·A∗α∗(ξ2) = α∗(β∗(ξ1) ·A∗ξ2) = α∗(ξ1 ·A∗α∗(ξ2)),
+α∗(ξ2) ·A∗β∗(ξ1) = α∗(ξ2 ·A∗β∗(ξ1)) = α∗(α∗(ξ2) ·A∗ξ1),
+for any ξ1, ξ2 ∈A∗. Rewriting the above equations in terms of the comultiplication, we get this
+lemma.
+Let (A, ·, ∆) be an ASI bialgebra. A pair (α, β) in Deﬁnition 3.12 is called a pair of averaging
+operators on (A, ·, ∆). A linear map α : A →A is called an averaging operator on (A, ·, ∆), if α
+is both an averaging operator on associative algebra A and an averaging operator on coassociative
+coalgebra (A, ∆). Clearly, (α, α) is a pair of averaging operators on ASI bialgebra (A, ·, ∆), and
+so that, (A, ∆, α, α) is an averaging ASI bialgebra, if α is an averaging operator on ASI bialgebra
+(A, ·, ∆).
+Proposition 3.15. Let (A, α) be an averaging algebra. Suppose that there are linear maps β :
+A →A and ∆: A →A ⊗A such that (A, ∆, β) is an averaging coalgebra. Then the quadruple
+(A, ∆, α, β) is an averaging ASI bialgebra if and only if ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched
+pair of averaging algebras, where (A∗, β∗) is the dual algebra of (A, ∆, β).
+Proof. If the quadruple (A, ∆, α, β) is an averaging ASI bialgebra, then (A, ·, ∆) is an ASI bialge-
+bra, and so that (A, A∗, r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of associative algebras. Moreover, by the
+deﬁnition of averaging ASI bialgebra again, we get (A∗, r∗
+A, l∗
+A, β∗) is a bimodule over (A, α), and
+BO HOU AND ZHANPENG CUI
+(A, r∗
+A∗, l∗
+A∗, α) is a bimodule over (A∗, β∗). Hence, ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair
+of averaging algebras.
+Conversely, if ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of averaging algebras, then (A, A∗,
+r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of associative algebras, and so that, (A, ·, ∆) is an ASI bialgebra.
+Moreover, by the deﬁnition of matched pair of averaging algebras again, we get (A∗, r∗
+A, l∗
+A, β∗)
+is a bimodule over (A, α), and (A, r∗
+A∗, l∗
+A∗, α) is a bimodule over (A∗, β∗). Thus, (A, ∆, α, β) is an
+averaging ASI bialgebra.
+Combining Propositions 3.9 and 3.15, we have the following conclusion.
+Theorem 3.16. Let (A, ·, α) be an averaging algebra. Suppose that there is a linear map β : A →A
+and a bilinear map ·′ : A∗⊗A∗→A∗such that (A∗, ·′, β∗) is an averaging algebra. Let ∆: A →A⊗A
+denote the linear dual of the multiplication on A∗. Then the following conditions are equivalent:
+(i) There is a double construction of averaging Frobenius algebra associated to (A, ·, α) and
+(A∗, ·′, β∗);
+(ii) ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) is a matched pair of averaging algebras;
+(iii) (A, ∆, α, β) is an averaging ASI bialgebra.
+4. Coboundary averaging antisymmetric infinitesimal bialgebras
+In this section, we study the coboundary averaging ASI bialgebras, and introduce the notion of
+Yang-Baxter equation in an averaging algebra. The notions of O-operators of averaging algebras
+and averaging dendriform algebras are introduced to provide antisymmetric solutions of Yang-
+Baxter equation in semidirect product averaging algebras and hence give rise to averaging ASI
+bialgebras.
+4.1. Coboundary averaging ASI bialgebras and Yang-Baxter equation. An averaging ASI
+bialgebra is called coboundary if it as an ASI bialgebra is coboundary.
+Deﬁnition 4.1. An averaging ASI bialgebra (A, ∆, α, β) is called coboundary if there exists an
+element r ∈A ⊗A, such that
+∆(a) := (id ⊗lA(a) −rA(a) ⊗id)(r),
+(4.1)
+for any a ∈A. In this case, we also call (A, ∆, α, β) is an averaging ASI bialgebra induced by r.
+Proposition 4.2 ([2, Theorem 2.3.5]). Let A be an associative algebra and r ∈A ⊗A. Deﬁne a
+linear map ∆: A →A ⊗A by Eq. (4.1). Then (A, ·, ∆) is an ASI bialgebra if and only if for any
+a1, a2 ∈A,
+ lA(a1) ⊗id −id ⊗rA(a1)  id ⊗lA(a2) −rA(a2) ⊗id  r + τ(r) = 0,
+(4.2)
+  id ⊗id ⊗lA(a1) −rA(a1) ⊗id ⊗id (r12r13 + r13r23 −r23r12) = 0.
+(4.3)
+Here for r = P
+i xi ⊗yi ∈A ⊗A, we denote r12r13 = P
+i, j xixj ⊗yi ⊗yj, r13r23 = P
+i, j xi ⊗xj ⊗yiyj and
+r23r12 = P
+i, j xj ⊗xiyj ⊗yi.
+Lemma 4.3. Let (A, α) be an averaging algebra, r ∈A ⊗A, and β : A →A be a linear map such
+that (A, lA, rA, β) is a bimodule over (A, α). If the linear map ∆: A →A ⊗A by Eq. (4.1) deﬁnes a
+coassociative coalgebra structure on A, then β is an averaging operator on (A, ∆) if and only if for
+any a ∈A,
+(id ⊗lA(β(a)))(β ⊗id −id ⊗α)(r) −(rA(β(a)) ⊗id)(α ⊗id −id ⊗β)(r) = 0,
+(4.4)
+(2 id ⊗βlA(a) −id ⊗lA(β(a)))(β ⊗id −id ⊗α)(r)
+(4.5)
++(2βrA(a) ⊗id −rA(β(a)) ⊗id)(α ⊗id −id ⊗β)(r) = 0.
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+If (A, ∆, β) is an averaging coalgebra, (A, r∗
+A∗, l∗
+A∗, α) is a bimodule over (A∗, ∆∗, β∗) if and only if for
+any a ∈A,
+  id ⊗lA(α(a)) −rA(α(a)) ⊗id (β ⊗id −id ⊗α)(r) = 0,
+(4.6)
+ 2 id ⊗αlA(a) + 2βrA(a) ⊗id −id ⊗lA(α(a)) −rA(α(a)) ⊗id (β ⊗id −id ⊗α)(r) = 0,
+(4.7)
+  id ⊗lA(α(a)) −rA(α(a)) ⊗id (α ⊗id −id ⊗β)(r) = 0,
+(4.8)
+ 2 id ⊗βlA(a) + 2αrA(a) ⊗id −id ⊗lA(α(a)) −rA(α(a)) ⊗id (α ⊗id −id ⊗β)(r) = 0.
+(4.9)
+Proof. First, since (A, lA, rA, β) is a bimodule over (A, α), for any a ∈A, we get rA(β(a))α =
+βrA(a)α = βrA(β(a)) and lA(β(a))α = βlA(a)α = βlA(β(a)), and so that,
+(β ⊗id)∆β(a) −(id ⊗β)∆β(a)
+= (β ⊗lA(β(a)) −βrA(β(a)) ⊗id)(r) −(id ⊗βlA(β(a)) −rA(β(a)) ⊗β)(r)
+= (id ⊗lA(β(a)))(β ⊗id −id ⊗α)(r) −(rA(β(a)) ⊗id)(α ⊗id −id ⊗β)(r),
+and
+2(β ⊗β)∆(a) −(β ⊗id)∆β(a) −(id ⊗β)∆β(a)
+= 2(β ⊗βlA(a) −βrA(a) ⊗β)(r) −(β ⊗lA(β(a)) −βrA(β(a)) ⊗id)(r)
+−(id ⊗βlA(β(a)) −rA(β(a)) ⊗β)(r)
+= (2 id ⊗βlA(a) −id ⊗lA(β(a)))(β ⊗id −id ⊗α)(r)
++ (2βrA(a) ⊗id −rA(β(a)) ⊗id)(α ⊗id −id ⊗β)(r),
+Thus, we get β is an averaging operator on (A, ∆) if and only if Eqs. (4.4) and (4.5) hold.
+Next, note that (A, r∗
+A∗, l∗
+A∗, α) is a bimodule over (A∗, ∆∗, β∗) if and only if (A∗, lA∗, rA∗, α∗) is a
+bimodule over (A∗, ∆∗, β∗), if and only if
+(β ⊗α)∆= (β ⊗id)∆α = (id ⊗α)∆α,
+(α ⊗β)∆= (id ⊗β)∆α = (α ⊗id)∆α,
+by Lemma 3.14, similar to the calculation above, we can get that (β⊗α)∆= (β⊗id)∆α = (id ⊗α)∆α
+if and only if Eqs. (4.6)-(4.7) hold, and (α ⊗β)∆= (id ⊗β)∆α = (α ⊗id)∆α if and only if Eqs.
+(4.8)-(4.9) hold. The proof is complete.
+Let (A, α) be an averaging algebra, r ∈A⊗A, and β : A →A be a linear map such that (A, lA, rA, β)
+is a bimodule over (A, α). Deﬁne a linear map ∆by Eq. (4.1). Then (A, ∆, α, β) is an averaging
+ASI bialgebra if and only if Eqs. (4.2)-(4.9) hold. In particular, (A, ∆, α, α) is an averaging ASI
+bialgebra if and only if Eqs. (4.2)-(4.5) for β = α hold.
+Proposition 4.4. Let (A, ∆, α, β) be an averaging ASI bialgebra, ˜∆: A∗→A∗⊗A∗be the linear
+dual of the multiplication of A and ∆∗: A∗⊗A∗→A∗be the linear dual of ∆. Then (A∗, −˜∆, β∗, α∗)
+is an averaging ASI bialgebra. Further, there is an averaging ASI bialgebra structure on the direct
+sum A ⊕A∗, containing the two averaging ASI bialgebras as averaging ASI sub-bialgebras.
+Proof. By [2, Remark 2.2.4], (A∗, ∆∗, −˜∆) is an ASI bialgebra. Note that (A∗, ∆∗, β∗) is an averaging
+algebra since (A, ∆, β) is an averaging coalgebra, (A∗, −˜∆, α∗) is an averaging coalgebra since (A, α)
+is an averaging algebra, and (A, lA, rA, β) is a bimodule over (A, α), (A∗, lA∗, rA∗, α∗) is a bimodule
+over (A∗, β∗), we get (A∗, −˜∆, β∗, α∗) is also an averaging ASI bialgebra.
+Let {e1, e2, · · · , en} be a basis of A, {e∗
+1, e∗
+2, · · · , e∗
+n} be the dual basis, and r = Pn
+i=1 ei⊗e∗
+i ∈A⊗A∗⊂
+(A⊕A∗)⊗(A⊕A∗). Since (A, ∆, α, β) is an averaging ASI bialgebra, there is a corresponding matched
+pair ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗). Let (A ⊲⊳A∗, α⊕β∗) be the averaging algebra structure on A⊕A∗
+obtained from this matched pair. By Lemma 3.8, we get (A ⊕A∗, lA⊲⊳A∗, rA⊲⊳A∗, β ⊕α∗) is a bimodule
+over (A ⊲⊳A∗, α ⊕β∗). Deﬁne
+∆A⊲⊳A∗(x) = (id ⊗lA⊲⊳A∗(x) −rA⊲⊳A∗(x) ⊗id)(r),
+BO HOU AND ZHANPENG CUI
+for any x ∈A ⊲⊳A∗. Then
+ (α ⊕β∗) ⊗id −id ⊗(β ⊕α∗)(r)
+n
+X
+i=1
+ α(ei) ⊗e∗
+i −ei ⊗α∗(e∗
+i ) =
+n
+X
+i=1
+α(ei) ⊗e∗
+i −
+n
+X
+i=1
+n
+X
+j=1
+ei ⊗⟨α∗(e∗
+i ), ej⟩e∗
+j
+n
+X
+i=1
+α(ei) ⊗e∗
+i −
+n
+X
+i=1
+n
+X
+j=1
+⟨e∗
+i , α(ej)⟩ei ⊗e∗
+j =
+n
+X
+i=1
+α(ei) ⊗e∗
+i −
+n
+X
+i=j
+α(ej) ⊗e∗
+j = 0.
+Similarly  (β ⊕α∗) ⊗id −id ⊗(α ⊕β∗)(r) = 0. Hence, Eqs. (4.4)-(4.9) hold. By [2, Theorem 2.3.6],
+Eqs. (4.2)-(4.3) hold. Therefore, (A ⊲⊳A∗, ∆A⊲⊳A∗, α ⊕β∗, β ⊕α∗) is an averaging ASI bialgebra.
+Obviously it contains (A, ∆, α, β) and (A∗, −˜∆, β∗, α∗) as averaging ASI sub-bialgebras.
+Proposition 4.4 provides a method for constructing averaging ASI bialgebra. More exactly, for
+any averaging ASI bialgebra (A, ∆, α, β), we get a new averaging ASI bialgebra (A ⊲⊳A∗, ∆A⊲⊳A∗, α⊕
+β∗, β⊕α∗), which is called the double averaging ASI bialgebra of (A, ∆, α, β). Moreover, as a direct
+conclusion, we have
+Corollary 4.5. Let (A, α) be an averaging algebra, r ∈A ⊗A, and β : A →A be a linear map such
+that (A, lA, rA, β) is a bimodule over (A, α). Then the linear map ∆: A →A ⊗A by Eq. (4.1) makes
+(A, ∆, α, β) is an averaging ASI bialgebra if Eq. (4.2) and the following equations hold:
+r12r13 + r13r23 −r23r12 = 0,
+(4.10)
+(α ⊗id −id ⊗β)(r) = 0,
+(4.11)
+(β ⊗id −id ⊗α)(r) = 0.
+(4.12)
+Recall that an element r ∈A ⊗A is called antisymmetric if τ(r) = −r, and is called symmetric if
+τ(r) = r. If r is symmetric or antisymmetric, Eq. (4.11) is equivalent to Eq. (4.12).
+Deﬁnition 4.6. Let (A, α) be an averaging algebra, r ∈A ⊗A, and β : A →A be a linear map.
+Then Eqs. (4.10)-(4.12) is called the Yang-Baxter equation in (A, α) with respect to β, or simply
+β-YBE in (A, α). If β = α, these equations are called the YBE in averaging algebra (A, α).
+Let (A, α) be an averaging algebra, r ∈A ⊗A, ∆: A →A ⊗A given by Eq. (4.1), and β : A →A
+be a linear map such that (A, lA, rA, β) is a bimodule over (A, α). By the deﬁnition above, we get the
+following corollary.
+Corollary 4.7. Let (A, α) be an averaging algebra, r ∈A ⊗A, and β : A →A be a linear map. If r
+is an antisymmetric solution of the β-YBE in (A, α), then (A, ∆, α, β) is an averaging ASI bialgebra,
+where ∆is given by Eq. (4.1).
+Example 4.8. Let (A, α) be the 3-dimensional averaging algebra, which is given by A = k{e1, e2, e3}
+with non-zero product e1e1 = e1, e1e2 = e2 = e2e1 and α(e1) = α(e2) = e3, α(e3) = 0. Deﬁne a
+linear map β : A →A by β(e1) = e3, β(e2) = −e3 and β(e3) = 0. Then (A∗, r∗
+A, l∗
+A, β∗) is a bimodule
+over (A, α).
+(i) Let r = e2 ⊗e3 −e3 ⊗e2. Then one can check that r is an antisymmetric solution of the
+β-YBE in (A, α). Thus r induces a comultiplication ∆: A →A ⊗A by Eq. (4.1), which is given by
+∆(e1) = −e2 ⊗e3 −e3 ⊗e2, ∆(e2) = ∆(e3) = 0, such that (A, ∆, α, β) is an averaging ASI bialgebra.
+(ii) Let r = e3 ⊗e3. Then one can check that r is a symmetric solution of the β-YBE in (A, α) and
+satisﬁes Eq. (4.2). Thus r also induces a trivial comultiplication ∆: A →A ⊗A by Eq. (4.1) such
+that (A, ∆, α, β) is an averaging ASI bialgebra.
+Example 4.9. Let (A, α) be the 3-dimensional commutative averaging algebra, which is given by
+A = k{e1, e2, e3} with non-zero product e1e1 = e1, e1e2 = e2 = e2e1 and α(e1) = e3, α(e3) = α(e2) =
+0. Then (A∗, r∗
+A, l∗
+A, β∗) is a bimodule over (A, α), where β : A →A is the zero map.
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+(i) Let r = e2 ⊗e3 −e3 ⊗e2. Then one can check that r is an antisymmetric solution of the
+β-YBE in (A, α). Thus r induces a comultiplication ∆: A →A ⊗A by Eq. (4.1), which is given by
+∆(e1) = −e2 ⊗e3 −e3 ⊗e2, ∆(e2) = ∆(e3) = 0, such that (A, ∆, α, β) is an averaging ASI bialgebra.
+(ii) Let r = e3 ⊗e3. Then one can check that r is a symmetric solution of the β-YBE in (A, α) and
+satisﬁes Eq. (4.2). Thus r also induces a trivial comultiplication ∆: A →A ⊗A by Eq. (4.1) such
+that (A, ∆, α, β) is an averaging ASI bialgebra.
+Let V be a vector space. Through the isomorphism V⊗V  Hom(V∗, V), any r = P
+i xi⊗yi ∈V⊗V
+can be view as a map r♯: V∗→V, explicitly, r♯(ξ) = P
+i⟨ξ, xi⟩yi, for any ξ ∈V∗.
+Proposition 4.10. Let (A, α) be an averaging algebra, r ∈A ⊗A be antisymmetric, β : A →A be a
+linear map. Then r is a solution of β-YBE in (A, α) if and only if r♯satisﬁes the following equations:
+αr♯= r♯β∗,
+(4.13)
+r♯(ξ1)r♯(ξ2) = r♯
+r∗
+A(r♯(ξ1))(ξ2) + l∗
+A(r♯(ξ2))(ξ1)
+(4.14)
+for any ξ1, ξ2 ∈A∗.
+Proof. First, by [2, Proposition 2.4.7], Eq. (4.10) holds if and only if Eq. (4.14) holds. Denote
+r = P
+i xi ⊗yi. For any ξ ∈A∗, note that
+r♯(β∗(ξ)) =
+X
+i
+⟨ξ, β(xi)⟩yi
+and
+α(r♯(ξ)) =
+X
+i
+⟨ξ, xi⟩α(yi),
+we get Eq. (4.12) holds if and only if Eq. (4.13) holds. Eq. (4.12) holds if and only if Eq. (4.11)
+holds, since r is antisymmetric. The proof is complete.
+Now, let (A, α, B) be a symmetric averaging Frobenius algebra. Then under the natural bijection
+Hom(A ⊗A, k)  Hom(A, A∗), the bilinear form B(−, −) corresponds to a linear map ϕ : A →A∗,
+which is given by ⟨ϕ(a1), a2⟩= B(a1, a2), for any a1, a2 ∈A. For any r ∈A ⊗A, deﬁne a linear
+map Rr : A →A, a 7→r♯(ϕ(a)), then we have the following proposition.
+Proposition 4.11. Let (A, α, B) be a symmetric averaging Frobenius algebra and r ∈A ⊗A be
+antisymmetric. Suppose that ˆα is the adjoint of α with respect to B(−, −). Then, r is a solution of
+ˆα-YBE in (A, α) if and only if Rr satisﬁes the following equations:
+αRr = Rrα,
+(4.15)
+Rr(a1)Rr(a2) = Rr(a1Rr(a2) + Rr(a1)a2),
+(4.16)
+for any a1, a2 ∈A. Moreover, in this case, (A, ∆, α, ˆα) is an averaging ASI bialgebra, where ∆is
+deﬁned by Eq. (4.1).
+Proof. By [3, Corollary 3.17], Eq. (4.10) holds if and only if Rr satisﬁes Eq. (4.16). Set r =
+P
+i xi ⊗yi. For any a ∈A, we have αRr(a) = αr♯(ϕ(a)) and
+Rrα(a) =
+X
+i
+B(α(a), xi)yi =
+X
+i
+B(a, ˆα(xi))yi = r♯ˆα∗(ϕ(a)).
+Since ϕ is a linear isomorphism, we get αr♯= r♯ˆα∗if and only if αRr = Rrα. Thus, the conclusion
+follows from Proposition 4.10.
+From Eqs. (4.16) and (4.14), we seem to see the shadows of the Rota-Baxter operator and O-
+operators. Next, we study the O-operators of averaging algebras.
+BO HOU AND ZHANPENG CUI
+4.2. O-operators of averaging algebras.
+Deﬁnition 4.12. Let (A, α) be an averaging algebra and (M, l, r, β) be a bimodule over (A, α). A
+linear map P : M →A is called an O-operator of (A, α) associated to (M, l, r, β) if P satisﬁes
+αP = Pβ,
+(4.17)
+P(m1)P(m2) = P
+l(P(m1))(m2) + r(P(m2))m1
+(4.18)
+for any m1, m2 ∈M.
+In the deﬁnition above, Eq. (4.18) means that P is an O-operator of associative algebra A as-
+sociated to (M, l, r). Let (A, α) be an averaging algebra. Then the identity map id : A →A is an
+O-operator of (A, α) associated to (A, lA, 0, α) or (A, 0, rA, α). Eqs. (4.13) and (4.14) mean that r♯
+is an O-operator of (A, α) associated to (A∗, l∗
+A, r∗
+A, β∗) if (A∗, l∗
+A, r∗
+A, β∗) is a bimodule over (A, α). In
+particular, in Deﬁnition 4.12, if the bimodule (M, l, r, β) is just the regular bimodule (A, lA, rA, α),
+the operator P is called a Rota-Baxter operator of weight 0 on averaging algebra (A, α). Then by
+Proposition 4.11, we have
+Corollary 4.13. Let (A, α, B) be a symmetric averaging Frobenius algebra and r ∈A ⊗A be
+antisymmetric. Suppose that ˆα is the adjoint of α with respect to B(−, −). Then, r is a solution of
+ˆα-YBE in (A, α) if and only if Rr is a Rota-Baxter operator (of weight 0) on the averaging algebra
+(A, α).
+For the O-operator of associative algebras, we have
+Proposition 4.14 ([5, Corollary 3.10]). Let A be an associative algebra and (M, l, r) be a bimodule
+over A. Let P : M →A be a linear map which is identiﬁed as an element in (A ⋉M∗) ⊗(A ⋉M∗)
+through Hom(M, A)  A ⊗M∗⊂(A ⋉M∗) ⊗(A ⋉M∗). Then r := P −τ(P) is an antisymmetric
+solution of YBE in A ⋉M∗if and only if P is an O-operator of A associated to M.
+We will generalize the above construction to the context of averaging algebras, showing that
+O-operators of averaging algebras give antisymmetric solutions of YBE in semidirect product av-
+eraging algebras and hence give rise to averaging ASI bialgebras.
+Proposition 4.15. Let (A, α) be an averaging algebra, (M, l, r) be a bimodule over A, and β : A →
+A, γ1, γ2 : M →M be linear maps. Then the following conditions are equivalent.
+(i) There is an averaging algebra (A ⋉M, α ⊕γ1) such that (A ⋉M, lA⋉M, rA⋉M, β ⊕γ2) is a
+bimodule over (A ⋉M, α ⊕γ1);
+(ii) There is an averaging algebra (A ⋉M∗, α ⊕γ∗
+2) such that (A ⋉M∗, lA⋉M∗, rA⋉M∗, β ⊕γ∗
+1) is a
+bimodule over (A ⋉M∗, α ⊕γ∗
+2);
+(iii) The following conditions are satisﬁed:
+(a) (M, l, r, γ1) is a bimodule over (A, α),
+(b) (A, lA, rA, β) is a bimodule over (A, α),
+(c) (M, l, r, γ2) is a bimodule over (A, α),
+(d) for any a ∈A and m ∈M,
+l(β(a))(γ1(m)) = γ2(l(a)(γ1(m))) = γ2(l(β(a))(m)),
+(4.19)
+r(β(a))(γ1(m)) = γ2(r(a)(γ1(m))) = γ2(r(β(a))(m)).
+(4.20)
+Proof. (i) ⇔(iii). By Proposition 2.7, (A ⋉M, α ⊕γ1) is an averaging algebra if and only if
+(M, l, r, γ1) is a bimodule over (A, α). Moreover, (A ⋉M, lA⋉M, rA⋉M, β ⊕γ2) is a bimodule over
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+(A ⋉M, α ⊕γ1) if and only if, for any a1, a2 ∈A and m1, m2 ∈M,
+lA⋉M(α(a1), γ1(m1))(β(a2), γ2(m2)) = (β ⊕γ2) lA⋉M(α(a1), γ1(m1))(a2, m2)
+(4.21)
+= (β ⊕γ2) lA⋉M(a1, m1)(β(a2), γ2(m2)),
+rA⋉M(α(a1), γ1(m1))(β(a2), γ2(m2)) = (β ⊕γ2) rA⋉M(α(a1), γ1(m1))(a2, m2)
+(4.22)
+= (β ⊕γ2) rA⋉M(a1, m1)(β(a2), γ2(m2)).
+Note that
+lA⋉M(α(a1), γ1(m1))(β(a2), γ2(m2)) =  α(a1)β(a2), l(α(a1))(γ2(m2)) + r(β(a2))(γ1(m1)),
+(β ⊕γ2) lA⋉M(α(a1), γ1(m1))(a2, m2) =  β(α(a1)a2), γ2(l(α(a1))(m2)) + γ2(r(a2)(γ1(m1))),
+(β ⊕γ2) lA⋉M(a1, m1)(β(a2), γ2(m2)) =  β(a1β(a2)), γ2(l(a1)(γ2(m2))) + γ2(r(β(a2))(m1)),
+we get Eq. (4.21) holds if and only if Eq. (2.1) hold for (b) and (c), and (4.20) hold. Similarly, we
+get Eq. (4.22) holds if and only if Eq. (2.2) holds for (b) and (c), and (4.19) holds.
+(ii) ⇔(iii). By the proof of (i) ⇔(iii), we get that (A ⋉M∗, α ⊕γ∗
+2) is an averaging algebra and
+(A ⋉M∗, lA⋉M∗, rA⋉M∗, β ⊕γ∗
+1) is a bimodule over (A ⋉M∗, α ⊕γ∗
+2), if and only if
+(a′) (M∗, r∗, l∗, γ∗
+2) is a bimodule over (A, α),
+(b′) (A, lA, rA, β) is a bimodule over (A, α),
+(c′) (M∗, r∗, l∗, γ∗
+1) is a bimodule over (A, α),
+(d′) for any a ∈A and ξ ∈M∗, we have l∗(β(a))(γ∗
+2(ξ)) = γ∗
+1(l∗(a)(γ∗
+2(ξ))) = γ∗
+1(l∗(β(a))(ξ)) and
+r∗(β(a))(γ∗
+2(ξ)) = γ∗
+1(r∗(a)(γ∗
+2(ξ))) = γ∗
+1(r∗(β(a))(ξ)).
+Note that (a) ⇔(c′), (b) = (b′), (c) ⇔(a′) and (d) ⇔(d′) by dual, we get the proof.
+Theorem 4.16. Let (A, α) be an averaging algebra, (M, l, r, γ1) be a bimodule over (A, α), β : A →
+A, γ2 : M →M and P : M →A be linear maps. Then we have
+(i) The element r := P −τ(P) is an antisymmetric solution of (β ⊕γ∗
+2)-YBE in the averaging
+algebra (A⋉M∗, α⊕γ∗
+1) if and only if P is an O-operator of associative algebra A associated
+to (M, l, r) and αP = Pγ2, βP = Pγ1.
+(ii) Assume that (M, l, r, γ2) is also a bimodule over (A, α). If P is an O-operator of (A, α)
+associated to (M, l, r, γ2) and Pγ1 = βP, then r := P −τ(P) is an antisymmetric solution of
+(β⊕γ∗
+2)-YBE in the averaging algebra (A⋉M∗, α⊕γ∗
+1). If in addition, (A, l, r, β) is a bimodule
+over (A, α) and Eqs. (4.19) and (4.20) are satisﬁed, then (A ⋉M∗, lA⋉M∗, rA⋉M∗, β ⊕γ∗
+2) is a
+bimodule over the averaging algebra (A ⋉M∗, α ⊕γ∗
+1). Therefore in this case, there is an
+averaging ASI bialgebra (A ⋉M∗, ∆, α ⊕γ∗
+1, β ⊕γ∗
+2), where the linear map ∆is deﬁned by
+Eq. (4.1) for r = P −τ(P).
+Proof. (i) First, following from Proposition 4.14, we get r := P −τ(P) is an antisymmetric solution
+of YBE in associative algebra A ⋉M∗if and only if P is an O-operator of associative algebra A
+associated to (M, l, r). We need to show that  (α ⊕γ∗
+1) ⊗id −id ⊗(β ⊕γ∗
+2)(r) = 0 if and only
+if αP = Pγ2 and βP = Pγ1. Let {e1, e2, · · · , en} be a basis of M, {e∗
+1, e∗
+2, · · · , e∗
+n} be the dual
+basis. Then P = Pn
+i=1 P(ei) ⊗e∗
+i ∈(A ⋉M∗) ⊗(A ⋉M∗), r = P −τ(P) = Pn
+i=1(P(ei) ⊗e∗
+i −e∗
+i ⊗
+P(ei)), and Pn
+i=1 γ∗
+1(e∗
+i ) ⊗P(ei) = Pn
+i=1
+Pn
+j=1⟨γ∗
+1(e∗
+i ), ej⟩e∗
+j ⊗P(ei) = Pn
+j=1 e∗
+j ⊗Pn
+i=1⟨e∗
+i , γ1(ej)⟩P(ei) =
+Pn
+i=1 e∗
+i ⊗P  Pn
+j=1⟨γ1(ei), e∗
+j⟩ej
+ = Pn
+i=1 e∗
+i ⊗P(γ1(ei)). Similarly, we also have Pn
+i=1 P(ei) ⊗γ∗
+2(e∗
+i ) =
+Pn
+i=1 P(γ2(ei)) ⊗e∗
+i . Then, we have
+ (α ⊕γ∗
+1) ⊗id (r) =
+n
+X
+i=1
+ α(P(ei)) ⊗e∗
+i −e∗
+i ⊗P(γ1(ei)),
+  id ⊗(β ⊕γ∗
+2)(r) =
+n
+X
+i=1
+ (P(γ2(ei)) ⊗e∗
+i −e∗
+i ⊗β(P(ei))).
+Thus,  (α ⊕γ∗
+1) ⊗id −id ⊗(β ⊕γ∗
+2)(r) = 0 if and only if αP = Pγ2 and βP = Pγ1.
+BO HOU AND ZHANPENG CUI
+(ii) It follows from item (i), Proposition 4.15 and Corollary 4.7.
+In particular, in the theorem above, if β = α and γ1 = γ2, we have the following corollary.
+Corollary 4.17. Let (A, α) be an averaging algebra, (M, l, r, γ1) be a bimodule over (A, α), P :
+M →A be an O-operator of (A, α) associated to (M, l, r, γ1). Then r := P−τ(P) is an antisymmetric
+solution of YBE in the averaging algebra (A ⋉M∗, α ⊕γ∗
+1), and so that, (A ⋉M∗, ∆, α ⊕γ∗
+1, α ⊕γ∗
+1)
+is an averaging ASI bialgebra, where the linear map ∆is deﬁned by Eq. (4.1) for r = P −τ(P).
+4.3. Averaging dendriform algebras. First, we recall the notion of dendriform algebras.
+Deﬁnition 4.18. Let A be a vector space and ≻, ≺: A ⊗A →A be two bilinear operations. The
+triple (A, ≻, ≺) is called a dendriform algebra if
+(a1 ≺a2) ≺a3 = a1 ≺(a2 ≺a3 + a2 ≻a3),
+(a1 ≻a2) ≺a3 = a1 ≻(a2 ≺a3),
+(a1 ≺a2 + a1 ≻a2) ≻a3 = a1 ≻(a2 ≻a3),
+for any a1, a2, a3 ∈A.
+For a dendriform algebra (A, ≻, ≺), deﬁne two linear maps l≻, r≺: A →Endk(A) by
+l≻(a1)(a2) = a1 ≻a2,
+r≺(a1)(a2) = a2 ≺a1,
+for any a1, a2 ∈A. Then we have the following proposition.
+Proposition 4.19 ([2]). Let (A, ≻, ≺) be a dendriform algebra. Then the bilinear operation
+a1 · a2 := a1 ≻a2 + a1 ≺a2,
+(4.23)
+for any a1, a2 ∈A, deﬁnes an associative algebra (A, ·), called the associated associative algebra of
+(A, ≻, ≺). Moreover, (A, l≻, r≺) is a bimodule over (A, ·), and the identity map idA : A →A is an
+O-operator of A associated to bimodule (A, l≻, r≺).
+Now, we consider the notion of averaging dendriform algebras.
+Deﬁnition 4.20. An averaging operator on a dendriform algebra (A, ≻, ≺) is a linear map α : A →
+A satisfying
+α(a1) ≻α(a2) = α(α(a1) ≻a2) = α(a1 ≻α(a2)),
+α(a1) ≺α(a2) = α(α(a1) ≺a2) = α(a1 ≺α(a2)),
+for any a1, a2 ∈A. A quadruple (A, ≻, ≺, α) is called an averaging dendriform algebra if (A, ≻, ≺) is
+a dendriform algebra and α is an averaging operator on (A, ≻, ≺).
+We will generalize some results of dendriform algebras to the context of averaging dendriform
+algebras.
+Proposition 4.21. Let (A, ≻, ≺, α) be an averaging dendriform algebra. Then (A, ·, α) is an aver-
+aging associative algebra, where the multiplication is deﬁned by Eq. (4.23), which is called the
+associated averaging algebra of (A, ≻, ≺, α). Moreover, (A, l≻, r≺, α) is a bimodule over (A, α), and
+the identity map idA : A →A is an O-operator of (A, α) associated to (A, l≻, r≺, α).
+Proof. Let (A, ≻, ≺, α) be an averaging dendriform algebra. It is easy to see that α is also an av-
+eraging operator for the multiplication is deﬁned by Eq. (4.23). Moreover, it is straightforward
+to show that Eqs. (2.1) and (2.2) hold for l = l≻and r = r≺if and only if α is an averaging
+operator on (A, ≻, ≺). Thus, (A, l≻, r≺, α) is a bimodule over (A, α). The last conclusion follows
+immediately.
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+Recall that a Rota-Baxter operator R on an associative algebra (A, ·) gives a dendriform algebra
+(A, ≻, ≺), where
+a1 ≻a2 = R(a1) · a2,
+a1 ≺a2 = a1 · R(a2),
+(4.24)
+for any a1, a2 ∈A [1]. Let (A, α) be an averaging algebra and R be a Rota-Baxter operator on the
+associative algebra A. If Rα = αR, then one can check that (A, ≻, ≺, α) is an averaging dendriform
+algebra. More generally, for O-operators of averaging algebras, we have
+Proposition 4.22. Let P : M →A be an O-operator of an averaging algebra (A, α) associated to
+a bimodule (M, l, r, β). Then there exists an averaging dendriform algebra structure (M, ≻, ≺, β) on
+M, where ≻and ≺are deﬁned by
+m1 ≻m2 := l(P(m1))(m2)
+and
+m1 ≺m2 := r(p(m2))(m1),
+for any m1, m2 ∈M.
+Proof. First, since P : M →A is an O-operator, ˆP :=
+0
+P
+: A ⊕M →A ⊕M is a Rota-Baxter
+operator on A ⋉M. Thus, there is a dendriform algebra structure on the vector space A ⊕V, which
+is deﬁned by
+(a1, m1) ≻(a2, m2) :=(P(m1), 0)(a2, m2) = (P(m1)a2, l(P(m1))(m2)),
+(a1, m1) ≺(a2, m2) :=(a1, m1)(P(m2), 0) = (a1P(m2), r(P(m2))(m1)),
+for all a1, a2 ∈A and m1, m2 ∈M. By the deﬁnition of O-operator, i.e., αP = Pβ, we get ˆP(α ⊕β) =
+(α ⊕β) ˆP. Thus, (A ⊕V, ≻, ≺, α ⊕β) is an averaging dendriform algebra. In particular, on the vector
+space M, there is an averaging dendriform subalgebra (V, ≻, ≺, β), in which ≻and ≺are exactly
+deﬁned in this proposition.
+At the end of this section, we illustrate a construction of averaging ASI bialgebras from averaging
+dendriform algebras.
+Proposition 4.23. Let (A, ≻, ≺, α) be an averaging dendriform algebra and (A, α) be the associated
+averaging algebra. Let {e1, e2, · · · , en} be a basis of A and {e∗
+1, e∗
+2, · · · , e∗
+n} be the dual basis. Then
+r = Pn
+i=1(ei ⊗e∗
+i −e∗
+i ⊗ei) is an antisymmetric solution of YBE in averaging algebra (A⋉A∗, α⊕α∗).
+Therefore, there is an averaging ASI bialgebra (A ⋉A∗, ∆, α ⊕α∗, α ⊕α∗), where the linear map ∆
+is deﬁned by Eq. (4.1) for r = Pn
+i=1(ei ⊗e∗
+i −e∗
+i ⊗ei).
+Proof. By Proposition 4.21, we get that the identity map idA is an O-operator of averaging algebra
+(A, α) associated to (A, l≻, r≺, α). Note that idA : A →A is just Pn
+i=1 ei ⊗e∗
+i by the isomorphism
+Hom(A, A)  A ⊗A∗⊂(A ⋉A∗) ⊗(A ⋉A∗), we get r = idA −τ(idA). Thus, we obtain the conclusion
+by Corollary 4.17.
+5. Factorizable averaging antisymmetric infinitesimal bialgebras
+In this section, we establish the factorizable theories for averaging antisymmetric inﬁnitesimal
+bialgebras. First, we introduce some notations. Let A be vector space. For any r ∈A ⊗A, it can
+be written as the sum of symmetric s(r) and skew-symmetric parts a(r), i.e., s(r), a(r) ∈A ⊗A
+satisfying τ(s(r)) = s(r), τ(a(r)) = −a(r) and r = s(r) + a(r). For any r ∈A ⊗A, we have deﬁned a
+linear map r♯: A∗→A by
+⟨r♯(ξ), η⟩= ⟨ξ ⊗η, r⟩.
+Now we deﬁne another linear map r♮: A∗→A by
+⟨ξ, r♮(η)⟩= −⟨ξ ⊗η, r⟩,
+for any ξ, η ∈A∗. If A is an associative algebra, then the associative algebra structure ·r on A∗dual
+to the comultiplication ∆deﬁned by Eq. (4.1) is given by ξ ·r η = r∗
+A(r♯(ξ))(η) + l∗
+A(r♮(η))(ξ), for any
+ξ, η ∈A∗.
+BO HOU AND ZHANPENG CUI
+Deﬁnition 5.1. Let (A, α) be an averaging algebra and r ∈A ⊗A. Then r is called (l, r)-invariant if
+(id ⊗lA(a) −rA(a) ⊗id)(r) = 0,
+for any a ∈A.
+That is, if r ∈A ⊗A (l, r)-invariant, then the comultiplication ∆deﬁned by Eq. (4.1) is zero.
+The (l, r)-invariant condition in an averaging algebra is the same as the (l, r)-invariant condition in
+an associative algebra. We review some conclusions about (l, r)-invariant condition in associative
+algebra.
+Proposition 5.2 ([29]). Let A be an associative algebra and r ∈A ⊗A.
+(i) r is (l, r)-invariant if and only if r♯(r∗
+A(a)(ξ)) = ar♯(ξ), for any a ∈A and ξ ∈A∗.
+(ii) Denote by I = r♯−r♮: A∗→A. Then, s(r) is (l, r)-invariant if and only if Ir∗
+A(a) = lA(a)I,
+or Il∗
+A(a) = rA(a)I, for any a ∈A.
+(iii) If s(r) is (l, r)-invariant, then, for any a ∈A and ξ, η ∈A∗, ⟨ξ, s(r)♯(η)a⟩= ⟨η, as(r)♯(ξ)⟩.
+Therefore, the associative algebra multiplication ·r on A∗reduces to
+ξ ·r η = r∗
+A(a(r)♯(ξ))(η) + l∗
+A(a(r)♯(η))(ξ),
+for any ξ, η ∈A∗.
+Proposition 5.3. Let (A, α) be an averaging algebra and r ∈A ⊗A. If s(r) is (l, r)-invariant, then r
+is a solution of the β-YBE in (A, α) if and only if (A∗, ·r, β∗) is an averaging algebra and the linear
+maps r♯, r♮: (A∗, ·r, β∗) →(A, α) are averaging algebra homomorphisms.
+Proof. Assume r is a solution of the β-YBE in (A, α). First, by a direct calculation, one can show
+that β∗is an averaging operator on (A∗, ·r), and so that (A∗, ·r, β∗) is an averaging algebra. Second,
+by [29], we get that if s(r) is (l, r)-invariant, then r satisﬁes the Yang-Baxter equation in associative
+algebra i.e., Eq. (4.10), if and only if (A∗, ·r) is an associative algebra and the linear maps r♯, r♮:
+(A∗, ·r) →(A, ·) are associative algebra homomorphisms. Finally, by Eq. (4.11), we get
+⟨(α ⊗id −id ⊗β)(r), ξ ⊗η⟩= ⟨r♯(α∗(ξ)), η⟩−⟨r♯(ξ), β∗(η)⟩
+= ⟨r♯(α∗(ξ)) −β(r♯(ξ)), η⟩
+= 0,
+for any ξ, η ∈A∗. That is, r♯α∗= βr♯. By the duality between r♯and r♮, we get r♮β∗= αr♮.
+Similarly, by Eq. (4.12), we get r♯β∗= αr♯. Thus, r♯and r♮are averaging algebra homomorphisms.
+Conversely, it is directly available from the above calculation.
+Now, we give the deﬁnition of factorizable averaging ASI bialgebra.
+Deﬁnition 5.4. Let (A, α) be an averaging algebra. If r ∈A ⊗A is a solution of the β-YBE in (A, α)
+and s(r) is (l, r)-invariant, then the averaging ASI bialgebra (A, ∆, α, β) induced by r is called a
+quasi-triangular averaging ASI bialgebra.
+The averaging ASI bialgebra (A, ∆, α, β) induced by r is called a factorizable if it is quasi-
+triangular and the linear map I = r♯−r♮: A∗→A is a linear isomorphism and Iβ∗= αI.
+For convenience, we can consider the linear map I = r♯−r♮: A∗→A as a composition of maps
+as follows:
+A∗
+r♯⊕r♮
+−−−−−−−−→A ⊕A
+(a1,a2)7→a1−a2
+−−−−−−−−−−−−−−−→A.
+The following result justiﬁes the terminology of a factorizable averaging ASI bialgebra.
+Proposition 5.5. Let (A, α) be an averaging algebra and r ∈A ⊗A. Assume the averaging ASI
+bialgebra (A, ∆, α, β) induced by r is factorizable. Then Im(r♯⊕r♮) is an averaging subalgebra of
+the direct sum averaging algebra A ⊕A, which is isomorphic to the averaging algebra (A∗, ·r, β∗).
+Moreover, any a ∈A has an unique decomposition a = a+ + a−, where a+ ∈Im(r♯) and a−∈Im(r♯).
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+Proof. Since (A, ∆, α, β) is quasi-triangular, both r♯and r♮are averaging algebra homomorphisms.
+Therefore, Im(r♯⊕r♮) is an averaging subalgebra of the direct sum averaging algebra (A⊕A, α⊕α).
+Since I : A∗→A is a linear isomorphism, it follows that r♯⊕r♮is injective, and so that the
+averaging algebra Im(r♯⊕r♮) is isomorphic to the averaging algebra (A∗, ·r, β∗). Moreover, since I
+is an isomorphism again, for any a ∈A, we have
+a = (r♯−r♮)(I−1(a)) = r♯(I−1(a)) −r♮(I−1(a)),
+which implies that a = a+ + a−, where a+ = r♯(I−1(a)) and a−= −r♮(I−1(a)). The uniqueness also
+follows from the fact that I is an isomorphism.
+Let (A, ∆, α, β) be a factorizable averaging ASI bialgebra. By Proposition 5.5, we get α(a) =
+α(a+)+α(a−) for any a ∈A. That is, each element in α(A) is factorizable in the set α(A). Following,
+we will give a class of factorizable averaging ASI bialgebras by the double of an averaging ASI
+bialgebra. Let (A, ∆, α, β) be an arbitrary averaging ASI bialgebra. By Theorem 3.16, there exists
+a matched pair of averaging algebras ((A, α), (A∗, β∗), r∗
+A, l∗
+A, r∗
+A∗, l∗
+A∗) and a double construction of
+averaging Frobenius algebra (A ⊲⊳A∗, α ⊕β∗, Bd) corresponding to it. Let {e1, e2, · · · , en} be a basis
+of A, {e∗
+1, e∗
+2, · · · , e∗
+n} be the dual basis, and r = Pn
+i=1 ei ⊗e∗
+i ∈A ⊗A∗⊂(A ⊕A∗) ⊗(A ⊕A∗). By
+Proposition 4.4, (A ⊲⊳A∗, ∆A⊲⊳A∗, α ⊕β∗, β ⊕α∗) is an averaging ASI bialgebra induced by r.
+Proposition 5.6. With the above notations, the averaging ASI bialgebra (A ⊲⊳A∗, ∆A⊲⊳A∗, α ⊕β∗, β ⊕
+α∗) induced by r is factorizable.
+Proof. First, by the proof of Proposition 4.4, we get that r := Pn
+i=1 ei ⊗e∗
+i is a solution of the β-
+YBE in (A, α). Second, since s(r) =
+Pn
+i=1(ei ⊗e∗
+i + e∗
+i ⊗ei), for any (ξ, a) ∈A∗⊕A we have
+s(r)♯(ξ, a) = 1
+2(a, ξ) ∈A ⊕A∗. Thus, for any (a1, ξ1), (a2, ξ2) ∈A ⊕A∗,
+(a1, ξ1) ∗s(r)+(ξ2, a2)
+a1a2 + r∗
+A∗(ξ1)(a2) + l∗
+A∗(ξ2)(a1), ξ1 ·A∗ξ2 + r∗
+A(a1)(ξ2) + l∗
+A(a2)(ξ1)
+= s(r)♯
+ξ1 ·A∗ξ2 + r∗
+A(a1)(ξ2) + l∗
+A(a2)(ξ1), a1a2 + r∗
+A∗(ξ1)(a2) + l∗
+A∗(ξ2)(a1)
+= s(r)♯ r∗
+A⊲⊳A∗(a1, ξ1)(ξ2, a2).
+By Proposition 5.2, we get s(r) is (lA⊲⊳A∗, rA⊲⊳A∗)-invariant. Thus, (A ⊲⊳A∗, ∆, α ⊕β∗, β ⊕α∗) is a
+quasi-triangular averaging ASI bialgebra. Finally, note that r♯, r♮: A∗⊕A →A ⊕A∗are given by
+r♯(ξ, a) = (0, ξ),
+and
+r♮(ξ, a) = (−a, 0),
+for any a ∈A and ξ ∈A∗. This implies that I(ξ, a) = (a, ξ). Thus, I is a linear isomorphism, and
+so that, (A ⊲⊳A∗, ∆, α ⊕β∗, β ⊕α∗) is a factorizable averaging ASI bialgebra.
+Example 5.7. Consider the averaging algebra (A, α) deﬁned with respect to a basis k{e1, e2, e3}
+given by Example 4.8, i.e. e1e1 = e1, e1e2 = e2 = e2e1 and α(e1) = α(e2) = e3, α(e3) = 0.
+We have a 3-dimensional averaging ASI bialgebra (A, ∆, α, β), where linear map β : A →A is
+given by β(e1) = e3, β(e2) = −e3, β(e3) = 0 and the nonzero comultiplication ∆: A →A ⊗A
+is given by ∆(e1) = −e2 ⊗e3 −e3 ⊗e2. Now, denote {e∗
+1, e∗
+2, e∗
+3} the dual basis of {e1, e2, e3} and
+r = e1 ⊗e∗
+1 + e2 ⊗e∗
+2 + e3 ⊗e∗
+3 ∈A ⊗A∗⊂(A ⊕A∗) ⊗(A ⊕A∗). Considering the double averaging
+ASI bialgebra constructed in Proposition 4.4, we get a 6-dimensional averaging ASI bialgebra
+(A ⊲⊳A∗, ∆A⊲⊳A∗, α ⊕β∗, β ⊕α∗), where α∗(e∗
+1) = α∗(e∗
+2) = 0, α∗(e∗
+3) = e∗
+1 + e∗
+2, β∗(e∗
+1) = β∗(e∗
+2) = 0,
+β∗(e∗
+3) = e∗
+1 −e∗
+2, and the nonzero multiplication and comultiplication are given by
+e1 ∗e1 = e1,
+e1 ∗e2 = e2 ∗e1 = e2,
+e∗
+2 ∗e∗
+3 = e∗
+3 ∗e∗
+2 = −e∗
+1,
+e1 ∗e∗
+1 = e∗
+1 ∗e1 = e∗
+1,
+e1 ∗e∗
+2 = e∗
+2 ∗e1 = e∗
+2 −e3,
+e1 ∗e∗
+3 = e∗
+3 ∗e1 = −e2,
+e2 ∗e∗
+2 = e∗
+2 ∗e2 = e∗
+1,
+∆A⊲⊳A∗(e1) = −e2 ⊗e3 −e3 ⊗e2,
+∆A⊲⊳A∗(e∗
+2) = −e∗
+1 ⊗e∗
+2 −e∗
+2 ⊗e∗
+1,
+∆A⊲⊳A∗(e∗
+1) = −e∗
+1 ⊗e∗
+1.
+BO HOU AND ZHANPENG CUI
+Then, one can check (A ⊲⊳A∗, ∆A⊲⊳A∗, α ⊕β∗, β ⊕α∗) is a quasi-triangular averaging ASI bialgebra.
+Moreover, note that r + τ(r) = e1 ⊗e∗
+1 + e2 ⊗e∗
+2 + e3 ⊗e∗
+3 + e∗
+1 ⊗e1 + e∗
+2 ⊗e2 + e∗
+3 ⊗e3, we get that
+the linear map I : (A ⊲⊳A∗)∗→A ⊲⊳A∗is given by
+I(e⋆
+1 ) = e∗
+1,
+I(e⋆
+2 ) = e∗
+2,
+I(e⋆
+3 ) = e∗
+3,
+I((e∗
+1)⋆) = e1,
+I((e∗
+2)⋆) = e2,
+I((e∗
+3)⋆) = e3,
+where {e⋆
+1, e⋆
+2 , e⋆
+3, (e∗
+1)⋆, (e∗
+2)⋆, (e∗
+3)⋆} in (A ⊲⊳A∗)∗is a dual basis of {e1, e2, e3, e∗
+1, e∗
+2, e∗
+3} in A ⊲⊳A∗.
+Hence, we get I is a linear isomorphism and I(β∗⊕α) = (α ⊕β∗)I. Thus, (A ⊲⊳A∗, ∆A⊲⊳A∗, α ⊕
+β∗, β ⊕α∗) is a factorizable averaging ASI bialgebra.
+Next, we will give a characterization of factorizable averaging ASI bialgebras by the Rota-Baxter
+operator on symmetric averaging Frobenius algebras. Let (A, α) be an averaging algebra and λ ∈k.
+A linear map R : A →A is called a Rota-Baxter operator of weight λ on (A, α) if
+Rα = αR,
+R(a1)R(a2) = R R(a1)a2 + a1R(a2) + λa1a2
+,
+for any a1, a2 ∈A. Clearly, a Rota-Baxter operator of weight 0 on (A, α) is an O-operator of (A, α)
+associated to the regular bimodule. Let (A, α, P) be an averaging algebra (A, α) with a Rota-Baxter
+operator R of weight λ. Then there is a new multiplication ·R on A deﬁned by
+a1 ·R a2 = R(a1)a2 + a1R(a2) + λa1a2,
+for any a1, a2 ∈A. Then, one can check that (A, ·R, α) is also an averaging algebra, and R is an
+averaging algebra homomorphism from (A, ·R, α) to (A, ·, α).
+Deﬁnition 5.8. A linear map R : A →A is called a Rota-Baxter operator of weight λ on a symmet-
+ric averaging Frobenius algebra (A, α, B), if R is a Rota-Baxter operator of weight λ on averaging
+algebra (A, α) and for any a1, a2 ∈A,
+B(R(a1), a2) + B(a1, R(a2)) + λB(a1, a2) = 0.
+Let R be a Rota-Baxter operator of weight λ on a symmetric averaging Frobenius algebra (A, α, B).
+If we deﬁne a linear map ˆR : A →A by B( ˆR(a1), a2) = B(a1, R(a2)) for all a1, a2 ∈A. Then, the
+equation in Deﬁnition 5.8 is equivalent to R + ˆR +λ id = 0. The following theorem shows that there
+is a one-to-one correspondence between factorizable averaging ASI bialgebras and symmetric av-
+eraging Frobenius algebras with a Rota-Baxter operator of weight λ.
+Theorem 5.9. Let (A, α) be an averaging algebra and r ∈A ⊗A. Suppose the averaging ASI
+bialgebra (A, ∆, α, β) induced by r is factorizable and I = r♯−r♮. We deﬁne a bilinear form BI by
+BI(a1, a2) = ⟨I−1(a1), a2⟩, for any a1, a2 ∈A. Then (A, α, BI) is a symmetric averaging Frobenius
+algebra. Moreover, the linear map R = λr♮I−1 : A →A is a Rota-Baxter operator of weight λ on
+(A, α, BI).
+Conversely, for any symmetric averaging Frobenius algebra (A, α, B) with a Rota-Baxter oper-
+ator R of weight λ, we have a linear isomorphism IB : A∗→A by ⟨I−1
+B (a1), a2⟩= B(a1, a2), for
+any a1, a2 ∈A. If λ , 0, we deﬁne
+r♯:= 1
+λ(R + λ id)IB :
+A∗−→A,
+and deﬁne r ∈A ⊗A by ⟨ξ ⊗η, r⟩= ⟨η, r♯(ξ)⟩, for any ξ, η ∈A∗. Then, r satisﬁes the ˆα-YBE in
+(A, α), and gives rise to a factorizable averaging ASI bialgebra (A, ∆, α, ˆα), where ∆is given by
+Eq. (4.1) and ˆα is the adjoint linear operator of α under the nondegenerate bilinear form B.
+Proof. If the averaging ASI bialgebra (A, ∆, α, β) induced by r is factorizable, then ASI bialgebra
+(A, ∆) is factorizable. By [29, Theorem 4.6], we get BI(−, −) is a nondegenerate symmetric in-
+variant bilinear form on A, and P is a Rota-Baxter operator of weight λ on symmetric averaging
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+Frobenius algebra (A, BI). Moreover, since r♯, r♮: (A∗, ·r, β∗) →(A, ·, α) are averaging algebra
+homomorphisms, we get
+Rα = λr♮I−1α = λr♮β∗I−1 = αλr♮I−1 = αP.
+Thus, R is a Rota-Baxter operator of weight λ on (A, α, BI).
+Conversely, since B is symmetric, we have I∗
+B = IB. Note that B(a1, R(a2)) + B(R(a1), a2) +
+λB(a1, a2) = 0, that is, ⟨I−1
+B (a1), R(a2)⟩+⟨I−1
+B R(a1), a2⟩+λ⟨I−1
+B (a1), a2⟩= 0, we get R∗I−1
+B +I−1
+B R+
+λI−1
+B = 0, and so that, IBR∗+RIB+λIB = 0. Thus, we have r♮= −(r♯)∗= −1
+λ
+ IBR∗+λIB
+ = 1
+λRIB
+and IB = r♯−r♮, if r ∈A⊗A is deﬁned as above. Since IB is a linear isomorphism, we only need to
+show that (A, ∆, α, ˆα) is a quasi-triangular averaging ASI bialgebra. By [29, Theorem 4.6] again, we
+get s(r) is (l, r)-invariant and r is a solution of Eq. (4.10). Thus, linear maps r♯, r♮: (A∗, ·r) →(A, ·)
+are associative algebra homomorphisms. For any a1, a2 ∈A, since
+⟨I−1
+B (α(a1)), a2⟩= B(α(a1), a2) = B(a1, ˆα(a2) = ⟨I−1
+B (a1), ˆα(a2)⟩= ⟨ˆα∗(I−1
+B (a1)), a2⟩,
+we get I−1
+B α = ˆα∗I−1
+B . Note that r♯= 1
+λ(R + λ id)IB and Rα = αR, we have
+r♯ˆα∗= 1
+λ(R + λ id)IB ˆα∗= 1
+λ(R + λ id)αIB = α  1
+λ(R + λ id)IB
+ = αr♯.
+That is to say, r♯: (A∗, ·r, ˆα∗) →(A, ·, α) is an averaging algebra homomorphism. Similarly, one
+can check that r♮: (A∗, ·r, ˆα∗) →(A, ·, α) is also an averaging algebra homomorphism. Thus, by
+Proposition 5.3, r is a solution of the ˆα-YBE in averaging algebra (A, α), and so that, (A, ∆, α, ˆα) is
+a factorizable averaging ASI bialgebra.
+Corollary 5.10. Let (A, α) be an averaging algebra and r ∈A ⊗A. Suppose the averaging ASI
+bialgebra (A, ∆, α, β) induced by r is factorizable and I = r♯−r♮. Then −λ id −R is also a Rota-
+Baxter operator of weight λ on symmetric averaging Frobenius algebra (A, α, BI), where BI and
+R are deﬁned in Theorem 5.9.
+Proof. It can be obtained by direct calculations.
+Let (A, ∆, α, β) and (A′, ∆′, α′, β′) be two averaging ASI bialgebras. A linear map f : A →A′ is
+called a homomorphism of averaging ASI bialgebras if f : (A, α) →(A′, α′) is a homomorphism of
+averaging algebras and satisﬁes
+(f ⊗f )∆= ∆′ f,
+and
+(f ⊗f )β = β′ f.
+Moreover, if f is a bijection, we call f : (A, ∆, α, β) →(A′, ∆′, α′, β′) is an isomorphism of averag-
+ing ASI bialgebras.
+Corollary 5.11. Let (A, α) be an averaging algebra and r ∈A ⊗A. Suppose the averaging ASI
+bialgebra (A, ∆, α, β) induced by r is factorizable, I = r♯−r♮and R = λr♮I−1 : A →A, where
+0 , λ ∈k. Then (A, ·R, ∆I, α, β) is an averaging ASI bialgebra, where
+∆∗
+I(ξ, η) = 1
+λI−1 I(ξ)I(η),
+for any ξ, η ∈A∗. Moreover, 1
+λI : A∗→A gives an averaging ASI bialgebra isomorphism from
+(A∗, ·r, ∆A∗, β∗, α∗) to (A, ·R, ∆I, α, β), where ∆∗
+A∗(a1, a2) = a1a2 for any a1, a2 ∈A.
+Proof. By [29, Corollary 4.9], 1
+λI : (A∗, ·r) →(A, ·R) is an isomorphism of associative algebras. By
+Proposition 5.3, we get (A∗, ·r, β∗) is an averaging algebra and Iβ∗= (r♯−r♮)β∗= α(r♯−r♮) = αI.
+That is, 1
+λI : (A∗, ·r, β∗) →(A, ·R, α) is an isomorphism of averaging associative algebras. Moreover,
+since ( 1
+λI)∗= 1
+λI, we get ( 1
+λI)∗(∆∗
+I(ξ, η)) =   1
+λI(ξ)  1
+λI(η) =  ( 1
+λI)∗(ξ) ( 1
+λI)∗(η), which means
+the map ( 1
+λI) : (A, ∆A∗, α∗) →(A∗, ∆I, β) is an averaging coalgebra isomorphism. Therefore,
+(A, ·R, ∆I, α, β) is also an averaging ASI bialgebra and 1
+λI is an isomorphism of averaging ASI
+bialgebra.
+BO HOU AND ZHANPENG CUI
+6. Perm bialgebras via commutative and cocommutative averaging ASI bialgebras
+A perm algebra is a vector space P with a bilinear operation such that p1(p2p3) = (p1p2)p3 =
+(p2p1)p3, for any p1, p2, p3 ∈P. Let A be a commutative associative algebra and α : A →A be an
+averaging operator on A. Deﬁne a new binary operations • : A ⊗A →A by
+a1 • a2 = α(a1)a2,
+for all a1, a2 ∈A. Then (A, •) is a perm algebra, which is called the perm algebra induced by com-
+mutative averaging algebra (A, α). We generalize this construction to the context of bialgebras,
+that is, we construct perm bialgebras from commutative and cocommutative averaging ASI bialge-
+bras. We establish the explicit relationships between them, as well as the equivalent interpretation
+in terms of the corresponding double constructions and matched pairs.
+In the following two sections, we always assume that A is a commutative associative algebra. In
+this case, we use (M, µ) to denote a bimodule (M, l, r) over A since µ := l = r, and call (M, µ) a
+module over A. Then (M∗, µ∗) is again a module over A. A bimodule over commutative averaging
+algebra is also called module over commutative averaging algebra.
+6.1. Induced matched pairs and induced Manin triples of perm algebras. We introduce the
+bimodule over a perm algebra.
+Deﬁnition 6.1. A bimodule of a perm algebra (P, •) is a triple (M, l, r), where M is a vector space
+and l, r : P →Endk(M) are linear maps satisfying
+l(p1 • p2) = l(p1)l(p2) = l(p2)l(p1),
+r(p1 • p2) = r(p2)r(p1) = r(p2)l(p1) = l(p1)r(p2),
+for any p1, p2 ∈P.
+Let (P, •) be a perm algebra. Deﬁne ˜lP, ˜rP : P →Endk(P) by ˜lP(p1)(p2) = p1•p2 and ˜rP(p1)(p2) =
+p2 • p1, for any p1, p2 ∈P. Obviously, (P,˜lP, ˜rP) is a bimodule of perm algebra (P, •), which is
+called the regular bimodule over P. More generally, for a bimodule over a perm algebra, we have
+Proposition 6.2. Let (P, •) be a perm algebra, M be a vector space and l, r : P →Endk(M) be
+linear maps. Deﬁne a binary operation on P ⊕M by
+(p1, m1)(p2, m2) =
+p1 • p2, l(p1)(m2) + r(p2)(m1)
+for any p1, p2 ∈P and m1, m2 ∈M. Then, (M, l, r) is a bimodule over P if and only if P ⊕M with
+the product as above is a perm algebra. In such a case, we call this perm algebra the semidirect
+product perm algebra of (P, •) by bimodule (M, l, r), and denote it by P ⋉M.
+Considering the bimodule structure on dual spaces, by straightforward veriﬁcation, we have the
+following lemma.
+Lemma 6.3. Let (P, •) be a perm algebra, (M, l, r) be a bimodule over it. Then (M∗, l∗, l∗−r∗) is also
+a bimodule over (P, •), which is called the dual bimodule of (M, l, r). In particular, (P∗,˜l∗
+P,˜l∗
+P −˜r∗
+P)
+is a bimodule over (P, •).
+A commutative averaging algebra induces a perm algebra. For a module over a commutative
+averaging algebra, we also have the corresponding conclusion.
+Proposition 6.4. Let (A, α) be a commutative averaging algebra, and (A, •) be the induced perm
+algebra. For any module (M, µ, β) over (A, α), we deﬁne
+l : A →Endk(M),
+l(a)(m) = µ(α(a))(m),
+r : A →Endk(M),
+r(a)(m) = µ(a)(β(m)),
+for any a ∈A and m ∈M. Then, (M, l, r) is a bimodule over (A, •).
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+Proof. Since for any a ∈A and m ∈M, µ(α(a))(β(m)) = β(µ(α(a))(m)) = β(µ(a)(β(m))), we get
+l(a1 • a2)(m) = µ(α(a1 • a2))(m) = µ(α(α(a1)a2)(m)) = µ(α(a1)α(a2))(m),
+l(a1)(l(a2)(m)) = µ(α(a1))(µ(α(a2))(m)) = µ(α(a1)α(a2))(m),
+l(a2)(l(a1)(m)) = µ(α(a2))(µ(α(a2))(m)) = µ(α(a1)α(a2))(m).
+for any a1, a2 ∈A and m ∈M, That is, l(a1 • a2) = l(a1)l(a2) = l(a2)l(a1). Similarly, we also have
+r(a1 • a2) = r(a2)r(a1) = r(a2)l(a1) = l(a1)r(a2). Thus, (M, l, r) is a bimodule over (A, •).
+The bimodule (M, l, r) in the proposition above is called the induced bimodule by module (M, µ, β).
+Let (A, α) be a commutative averaging algebra and (A, •) be the induced perm algebra of (A, α). The
+bimodule (A, l, r) over (A, •) induced by the regular module (A, lA, α) is exactly the regular bimodule
+(A,˜lA, ˜rA) over (A, •).
+Proposition 6.5. Let (A, α) be a commutative averaging algebra and (A, •) be the induced perm
+algebra. Suppose that (M, µ, β) is a module over (A, α), and (M, l, r) is the bimodule over (A, •)
+induced by (M, µ, β). Then, the dual bimodule (M∗, l∗, l∗−r∗) of (M, l, r) is the induced bimodule
+over the perm algebra (A, •) by (M∗, µ∗, β∗) if and only if
+β(µ(a)(m)) = µ(α(a))(m) −µ(a)(β(m)),
+for any a ∈A and m ∈M.
+In particular, when taking (M, µ, β) = (A, lA, β), we get that (A∗,˜l∗
+A,˜l∗
+A −˜r∗
+A) is induced by
+(A∗, l∗
+A, β∗) if and only if β(a1a2) = α(a1)a2 −a1β(a2), for any a1, a2 ∈A.
+Proof. We only prove the ﬁrst part. Denote by (M∗, l′, r′) the bimodule over (A, •) induced by
+(M∗, µ∗, β∗). Since (M, l, r) is induced by (M, µ, β), for any a ∈A, m ∈M, ξ ∈M∗, we have
+⟨l′(a)(ξ), m⟩= ⟨µ∗(α(a))(ξ), m⟩= ⟨ξ, µ(α(a))(m)⟩= ⟨ξ, l(a)(m)⟩= ⟨l∗(a)(ξ), m⟩,
+⟨r′(a)(ξ), m⟩= ⟨µ∗(a)(β∗(ξ)), m⟩= ⟨ξ, β(µ(a)(m))⟩
+⟨(l∗−r∗)(a)(ξ), m⟩= ⟨ξ, l(a)(m)⟩−⟨ξ, r(a)(m)⟩= ⟨ξ, µ(α(a))(m)⟩−⟨ξ, µ(a)(β(m))⟩,
+Thus, (M∗, l′, r′) = (M∗, l∗, l∗−r∗) if and only if β(µ(a)(m)) = µ(α(a))(m)−µ(a)(β(m)), for any a ∈A
+and m ∈M.
+Now we consider the relationship between the matched pair of commutative averaging algebras
+and the matched pair of induced perm algebras.
+Deﬁnition 6.6. A matched pair of perm algebras consists of perm algebras (A, •) and (B, •), to-
+gether with linear maps lA, rA : A →Endk(B) and lB, rB : B →Endk(A) such that A ⊕B is a perm
+algebra, where the multiplication is deﬁned by
+(a1, b1)(a2, b2) :=  a1 • a2 + lB(b1)(a2) + rB(b2)(a1),
+b1 • b2 + lA(a1)(b2) + rA(a2)(b1),
+for any a1, a2 ∈A and b1, b2 ∈B. The matched pair of perm algebras is denoted by ((A, •), (B, •),
+lA, rA, lB, rB) and the resulting perm algebra structure on A ⊕B is denoted by (A, •) ⊲⊳(B, •).
+In a matched pair of perm algebras ((A, •), (B, •), lA, rA, lB, rB), (A, lB, rB) is a bimodule over perm
+algebra (B, •) and (B, lA, rA) is a bimodule over perm algebra (A, •). In particular, if the multipli-
+cation of B is trivial, resulting perm algebra is just the semidirect product of (A, •) by bimodule
+(B, lA, rA) deﬁned in Proposition 6.4.
+Proposition 6.7. Let ((A, α), (B, β), µA, µB) be a matched pair of commutative averaging algebras,
+(A, •) and (B, •) be the induced perm algebras of (A, α) and (B, β) respectively. Then ((A, •), (B, •),
+lA, rA, lB, rB) is a matched pair of perm algebras, called the induced matched pair of perm algebras
+by ((A, α), (B, β), µA, µB), where (B, lA, rA) is the induced bimodule over (A, •) by (B, µA, β) and
+(A, lB, rB) is the induced bimodule over (B, •) by (A, µB, α).
+BO HOU AND ZHANPENG CUI
+Moreover, the perm algebra (A, •) ⊲⊳(B, •) obtained by the matched pair ((A, •), (B, •), lA, rA,
+lB, rB) is exactly the perm algebra induced by the commutative averaging algebra (A ⊲⊳B, α ⊕β)
+obtained by the matched pair ((A, α), (B, β), µA, µB).
+Proof. Let (A ⊲⊳B, α ⊕β) be the commutative averaging algebra obtained by the matched pair
+((A, α), (B, β), µA, µB), and (A ⊕B, ⋄) be the perm algebra induced by (A ⊲⊳B, α ⊕β). Note that, for
+any a1, a2 ∈A and b1, b2 ∈B,
+(a1, b1) ⋄(a2, b2)
+= (α(a1), β(b1))(a2, b2)
+α(a1)a2 + µB(β(b1))(a2) + µB(b2)(α(a1)), β(b1)b2 + µA(α(a1))(b2) + µA(a2)(β(b1))
+a1 • a2 + lB(b1)(a2) + rB(b2)(a1), b1 • b2 + lA(a1)(b2) + rA(a2)(b1)
+we get ((A, •), (B, •), lA, rA, lB, rB) is a matched pair. And we have already shown that the perm
+algebra structure on A ⊕B obtained from this induced matched pair of perm algebras is exactly the
+induced perm algebra by (A ⊲⊳B α ⊕β).
+In particular, if the multiplication of B is trivial, we have the following corollary.
+Corollary 6.8. Let (A, α) be a commutative averaging algebra and (A, •) be the perm algebra
+induced by (A, α), and (M, µ, β) be a bimodule over (A, α). Suppose that (A ⋉M, α ⊕β) is the
+semidirect product (commutative) averaging algebra of (A, α) by (M, µ, β). Then the semidirect
+product perm algebra of (A, •) by (M, l, r), where (M, l, r) is the induced bimodule by (M, µ, β), is
+exactly the perm algebra induced by (A ⋉M, α ⊕β).
+Moreover, by Propositions 6.7 and 6.5, we have
+Corollary 6.9. Let (A, α) be a commutative averaging algebra. Suppose that there is a linear map
+β : A →A such that (A∗, β∗) is a commutative averaging algebra and ((A, α), (A∗, β∗), l∗
+A, l∗
+A∗) is a
+matched pair of commutative averaging algebras. Denote by (A, •) and (A∗, •) the perm algebras
+induced by (A, α) and (A∗, β∗) respectively. Then, ((A, •), (A∗, •), ˜l∗
+A, ˜l∗
+A −˜r∗
+A, ˜l∗
+A∗, ˜l∗
+A∗−˜r∗
+A∗) is a
+matched pair of perm algebras such that it is the induced matched pair by ((A, α), (A∗, β∗), l∗
+A, l∗
+A∗)
+if and only if for any a1, a2 ∈A, ξ1, ξ2 ∈A∗,
+β(a1a2) = α(a1)a2 −a1β(a2)
+and
+α∗(ξ1 ·A∗ξ2) = β∗(ξ1) ·A∗ξ2 −ξ1 ·A∗α∗(ξ2).
+Next, we consider the Manin triples of perm algebras induced by the double construction of
+averaging Frobenius algebras. Recall that a bilinear form ˜B(−, −) on a perm algebra (P, •) is called
+invariant if
+˜B(p1 • p2, p3) = ˜B(p1, p2 • p3 −p3 • p2),
+for any p1, p2, p3 ∈P.
+Deﬁnition 6.10 ([21, 16]). A Manin triple of perm algebras is a triple ((P, ⋄, ˜B), (P+, •), (P−, •)),
+where (P, ⋄) is a perm algebra and ˜B(−, −) is a nondegenerate antisymmetric invariant bilinear
+form on (P, ⋄) such that:
+(i) (P+, •) and (P−, •) are perm subalgebras of (P, ⋄);
+(ii) P = P+ ⊕P−as vector spaces;
+(iii) P+ and P−are isotropic with respect to ˜B(−, −).
+Proposition 6.11. Let (A, α) be a commutative averaging algebra and (A, •) be the induced perm
+algebra by (A, α). Suppose that there is a linear map β : A →A such that (A∗, β∗) is a commutative
+averaging algebra, and (A∗, •) is the induced perm algebra by (A∗, β∗). Then there is a Manin triple
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+((A ⊕A∗, ⋄, ˜Bd), (A, •), (A∗, •)) of perm algebras such that the perm algebra (A ⊕A∗, ⋄) is induced
+by (A ⊲⊳A∗, α ⊕β∗), if and only if for any a1, a2 ∈A,
+β(a1a2) = α(a1)a2 −a1α(a2),
+(6.1)
+∆α = (β ⊗id)∆−(id ⊗β)∆,
+(6.2)
+where the bilinear form ˜Bd(−, −) on A⊕A∗is deﬁned by ˜Bd((a1, ξ1), (a2, ξ2)) := ⟨ξ2, a1⟩−⟨ξ1, a2⟩,
+for any a1, a2 ∈A and ξ1, ξ2 ∈A∗.
+Proof. Clearly, the bilinear from ˜Bd(−, −) is nondegenerate antisymmetric. Since the perm algebra
+(A⊕A∗, ⋄) is induced by (A ⊲⊳A∗, α⊕β∗), it is easy to see that (A, •) and (A∗, •) are perm subalgebras
+of (A ⊕A∗, ⋄), A and A∗are isotropic with respect to ˜Bd(−, −), and for any a1, a2, a3 ∈A and
+ξ1, ξ2, ξ3 ∈A∗,
+˜Bd
+ (a1, ξ1) ⋄(a2, ξ2), (a3, ξ3)
+= ⟨ξ3, α(a1)a2⟩+ ⟨β∗(ξ1) ·A∗ξ3, a2⟩+ ⟨α∗(ξ2 ·A∗ξ3), a1⟩
+−⟨β∗(ξ1) ·A∗ξ2, a3⟩−⟨ξ2, α(a1)a3⟩−⟨ξ1, β(a2a3)⟩,
+˜Bd
+ (a1, ξ1), (a2, ξ2) ⋄(a3, ξ3) −(a3, ξ3) ⋄(a2, ξ2)
+= ⟨β∗(ξ2) ·A∗ξ3, a1⟩+ ⟨ξ3, a1α(a2)⟩+ ⟨ξ2, β(a1a3)⟩−⟨ξ1, α(a2)a3⟩
+−⟨ξ1 ·A∗β∗(ξ2), a3⟩−⟨α∗(ξ1 ·A∗ξ3), a2⟩−⟨ξ2 ·A∗β∗(ξ3), a1⟩−⟨ξ2, a1α(a3)⟩
+−⟨ξ3, β(a1a2)⟩+ ⟨ξ1, a2α(a3)⟩+ ⟨ξ1 ·A∗β∗(ξ3), a2⟩+ ⟨α∗(ξ1 ·A∗ξ2), a3⟩,
+Thus, ˜Bd(−, −) is invariant on the perm algebra (P, ⋄) if and only if Eq. (6.1) holds and α∗(ξ1·A∗ξ2) =
+β∗(ξ1) ·A∗ξ2 −ξ1 ·A∗β∗(ξ2) for any ξ1, ξ2 ∈A∗. Note that the equation above is just the dual of Eq.
+(6.2), we get the proof.
+6.2. Induced perm bialgebras and solutions of Yang-Baxter equation. Recall that a pair (P, ¯∆)
+is called a perm coalgebra, where P is a vector space and ¯∆: P →P ⊗P is a linear map such that
+(¯∆⊗id)¯∆= (id ⊗¯∆)¯∆= (τ ⊗id)(¯∆⊗id)¯∆.
+The notion of a perm coalgebra is the dualization of the notion of a perm algebra, that is, (P, ¯∆) is
+a ﬁnite-dimensional perm coalgebra if and only if (P∗, ¯∆∗) is a perm algebra.
+Lemma 6.12. Let (A, ∆, β) be an averaging cocommutative coalgebra. Then (A, ¯∆) is perm coal-
+gebra, called the perm coalgebra induced by (A, ∆, β), where ¯∆is deﬁned by
+¯∆= (β ⊗id)∆.
+Moreover, (A∗, ¯∆∗) is exactly the perm algebra induced by the averaging commutative algebra
+(A∗, ∆∗, β∗).
+Proof. Since (A, ∆, β) is a cocommutative averaging coalgebra, we get a commutative averaging
+algebra (A∗, ∆∗, β∗). Let (A∗, •) be the perm algebra induced by (A∗, ∆∗, β∗), that is, for any ξ1, ξ2 ∈
+A∗, ξ1 • ξ2 := ∆∗(β∗(ξ1) ⊗ξ2). It is straightforward that • is just ¯∆∗, the linear dual of ¯∆. Thus,
+(A∗, ¯∆∗) is the perm algebra induced by (A∗, ∆∗, β∗), and so that, (A, ¯∆) is a perm coalgebra.
+Deﬁnition 6.13 ([21, 16]). A perm bialgebra is a triple (P, •, ¯∆), where (P, •) is a perm algebra and
+(P, ¯∆) is a perm coalgebra, such that for any p1, p2 ∈P,
+¯∆(p1 • p2) = ((˜l −˜r)(p1) ⊗id)¯∆(p2) + (id ⊗˜r(p2))¯∆(p1),
+(6.3)
+τ(˜r(p2) ⊗id)¯∆(p1) = (˜r(p1) ⊗id)¯∆(p2),
+(6.4)
+¯∆(p1 • p2) = (id ⊗˜l(p1))¯∆(p2) + ((˜l −˜r)(p2) ⊗id)(¯∆(p1) −τ¯∆(p1)).
+(6.5)
+BO HOU AND ZHANPENG CUI
+Proposition 6.14. Let (A, α) be a commutative averaging algebra, (A, ∆, β) be a cocommutative
+averaging coalgebra, (A, •) be the perm algebra induced by (A, α) and (A, ¯∆) be the perm coalgebra
+induced by (A, ∆, β). Suppose that (A, ∆, α, β) is a commutative and cocommutative averaging ASI
+bialgebra. Then (A, •, ¯∆) is a perm bialgebra if and only if, for any a1, a2 ∈A,
+(βlA(a2) ⊗id)∆(α(a1)) −(βlA(α(a2)) ⊗id)∆(a1) + (lA(a1)αβ ⊗id)∆(a2) = 0,
+(6.6)
+(id ⊗lA(a2)αβ)∆(a1) −(lA(a1)αβ ⊗id)∆(a2) = 0,
+(6.7)
+(βlA(a2) ⊗id)∆(α(a1)) −(lA(α(a2))β ⊗id)∆(a1) + (lA(a2)αβ ⊗id)∆(a1)
+(6.8)
++ (lA(α(a2)) ⊗β)∆(a1) −(lA(a2)α ⊗β)∆(a1) = 0.
+Proof. For any a1, a2 ∈A, by Eq. (3.1), we have
+¯∆(a1 • a2) = ¯∆(α(a1)a2) = (β ⊗id)∆(α(a1)a2) = (βlA(a2) ⊗id)∆(α(a1)) + (β ⊗lA(α(a1)))∆(a2).
+Moreover, since A is commutative and cocommutative, we get
+((˜l −˜r)(a1) ⊗id)¯∆(a2) + (id ⊗˜r(a2))¯∆(a1)
+= ((˜l −˜r)(a1) ⊗id)(β ⊗id)∆(a2) + (id ⊗˜r(a2))(β ⊗id)∆(a1)
+= (βlA(α(a1)) ⊗id)∆(a2) −(lA(a1)αβ ⊗id)∆(a2) + (β ⊗lA(a2)α)∆(a1).
+Note that the Eq. (3.1) means  lA(a1) ⊗id −id ⊗lA(a1)∆(a2) =  lA(a2) ⊗id −id ⊗lA(a2)∆(a1), we
+get Eq. (6.3) holds if and only if Eq. (6.6) holds. Similarly, we can get Eq. (6.4) holds if and only
+if Eq. (6.7) holds and Eq. (6.5) holds if and only if Eq. (6.8) holds. The proof is ﬁnished.
+In Proposition 6.14, if Eqs. (6.1) and (6.2) hold, then we obtain (α ⊗β)∆= 0, a1α(β(a2)) = 0 for
+any a1, a2 ∈A, and one can check that Eqs. (6.3)-(6.5) hold. That is to say, in this case, (A, •, ¯∆) is a
+perm bialgebra, which is called the induced perm bialgebra by a commutative and cocommutative
+averaging ASI bialgebra (A, ∆, α, β).
+Example 6.15. Consider the averaging ASI bialgebra (A, ∆, α, β) given in Example 4.9. That is,
+A = k{e1, e2, e3}, the non-zero product is given by e1e1 = e1, e1e2 = e2 = e2e1, the comultiplication
+is given by ∆(e1) = −e2 ⊗e3 −e3 ⊗e2, ∆(e2) = ∆(e3) = 0, α(e1) = e3, α(e3) = α(e2) = 0 and
+β = 0. Then one can check that the induced perm bialgebra (A, •, ¯∆) by (A, ∆, α, β) is trivial, i.e.,
+the multiplication • and the comultiplication ¯∆are zero.
+For perm bialgebras, we have the following Theorem.
+Theorem 6.16 ([21, 16]). Let (P, •) be a perm algebra. Suppose that there is a perm algebra
+structure (P∗, •) on A∗, and ∆: P →P ⊗P is the linear dual of • in P∗. Then the following
+conditions are equivalent:
+(i) (P, •, ∆) is a perm bialgebra;
+(ii) ((P, •), (P∗, •), ˜l∗
+A, ˜l∗
+A −˜r∗
+A, ˜l∗
+A∗, ˜l∗
+A∗−˜r∗
+A∗) is a matched pair of perm algebras;
+(iii) There is a Manin triple of perm algebras ((A ⊲⊳A∗, ⋄, ˜Bd), A, A∗) associated to (A, •) and
+(A∗, •), where ˜Bd is deﬁned in Proposition 6.11.
+Thus, for the induced matched pair of perm algebras, induced Manin triple of perm algebras and
+induced perm bialgebras, we have
+((A, α), (A∗, α∗), l∗
+A, l∗
+A∗)
+a matched pair of
+commutative averaging algebras
+Cor.6.9
+o Thm. 3.16 /
+(A, ∆, α, α)
+a commutative and cocommutative
+averaging ASI bialgebra
+oThm. 3.16/
+Pro. 6.14
+(A ⊲⊳A∗, α ⊕α∗, Bd)
+a double construction of
+commutative averaging Frobenius algebra
+Pro. 6.11
+(A, A∗,˜l∗
+A,˜l∗
+A −˜r∗
+A,˜l∗
+A∗,˜l∗
+A∗−˜r∗
+A∗)
+the induced matched pair
+of perm algebras
+o
+Thm. 6.16
+(A, •, ¯∆)
+the induced
+perm bialgebra
+o
+Thm. 6.16
+/ ((A ⊕A∗, •, ˜Bd), A, A∗)
+the induced Manin triple
+of perm algebras
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+Next, we consider solutions of Yang-Baxter equation in perm algebras. Let (P, •) be a perm
+algebra and r ∈P ⊗P. Then equation
+r12 • r23 −r13 • r23 + r12 • r13 −r13 • r12 = 0
+is called the Yang-Baxter equation in perm algebra (P, •). The solutions of Yang-Baxter equation
+in perm algebras are closely related to the perm bialgebras [21].
+Proposition 6.17. Let (A, α) be a commutative averaging algebra, (A, •) be the perm algebra in-
+duced by (A, α), and (M, µ, β) be a bimodule over (A, α). If Eq. (6.1) holds, then each solution of
+β-YBE in (A, α) is a solution of YBE in the induced perm algebra (A, •).
+Proof. Suppose that r = P
+i xi ⊗yi ∈A ⊗A is a solution of β-YBE in (A, α). That is,
+X
+i, j
+xixj ⊗yi ⊗yj +
+X
+i, j
+xi ⊗xj ⊗yiyj −
+X
+i, j
+xj ⊗xiyj ⊗yi = 0,
+X
+i
+α(xi) ⊗yi =
+X
+i
+xi ⊗β(yi),
+X
+i
+β(xi) ⊗yi =
+X
+i
+xi ⊗α(yi).
+Since β(a1a2) = α(a1)a2 −a1α(a2) for any a1, a2 ∈A, we have
+r13 • r23 + r13 • r12
+X
+i, j
+xi ⊗xj ⊗α(yi)yj +
+X
+i, j
+α(xi)xj ⊗yj ⊗yi
+X
+i, j
+β(xj) ⊗xiyj ⊗yi −
+X
+i, j
+β(xixj) ⊗yi ⊗yj +
+X
+i, j
+α(xi)xj ⊗yj ⊗yi
+X
+i, j
+β(xj) ⊗xiyj ⊗yi −
+X
+i, j
+α(xj)xi ⊗yi ⊗yj +
+X
+i, j
+α(xi)xj ⊗yi ⊗yj +
+X
+i, j
+α(xi)xj ⊗yj ⊗yi
+X
+i, j
+β(xj) ⊗xiyj ⊗yi +
+X
+i, j
+α(xi)xj ⊗yi ⊗yj
+X
+i, j
+xi ⊗α(yi)xj ⊗yj +
+X
+i, j
+α(xi)xj ⊗yi ⊗yj
+= r12 • r23 + r12 • r13.
+This means that r is a solution of YBE in the induced perm algebra (A, •).
+Example 6.18. Let (A, α) be the 3-dimensional commutative averaging algebra, which is given
+by A = k{e1, e2, e3} with non-zero product e1e1 = e2, e1e2 = e3 = e2e1 and α(e1) = e2 + e3,
+α(e2) = −e2, α(e3) = e3. Deﬁne linear map β : A →A by β(e1) = −e1, β(e2) = 0, β(e3) = e3.
+Then (A∗, r∗
+A, l∗
+A, β∗) is a bimodule over (A, α), Eq. (6.1) holds and the induced perm algebra (A, •)
+is given by e1 • e1 = e3 = e2 • e1. Let r = e3 ⊗e3. Then one can check that r is a symmetric solution
+of the β-YBE in (A, α) and satisﬁes Eq. (4.2). It is easy to see that r is also a solution of the YBE in
+perm algebra (A, •).
+Recently, Lin, Zhou and Bai constructed Lie biagebra by using a perm algebra and a pre-Lie
+algebra [21]. Recall that a pre-Lie algebra (Q, ◦) is a vector space Q with a binary operation
+◦: Q ⊗Q →Q such that
+(q1 ◦q2) ◦q3 −q1 ◦(q2 ◦q3) = (q2 ◦q1) ◦q3 −q2 ◦(q1 ◦q3),
+for any q1, q2, q3 ∈Q. Let (Q, ◦) be a pre-Lie algebra. A bilinear from ω(−, −) is called invariant,
+if ω(q1 ◦q2, q3) = −ω(q2, q1 ◦q3 −q3 ◦q1). A pre-Lie algebra (Q, ◦) with an antisymmetric
+nondegenerate invariant bilinear form ω(−, −) is called a quadratic pre-Lie algebra. Let (P, •) be a
+perm algebra and (Q, ◦) be a pre-Lie algebra. Deﬁne a binary operation [−, −] : (P⊗Q)⊗(P⊗Q) →
+(P ⊗Q) by
+[p1 ⊗q1, p2 ⊗q2] = (p1 • p2) ⊗(q1 ◦q2) −(p2 • p1) ⊗(q2 ◦q1),
+BO HOU AND ZHANPENG CUI
+for any p1, p2 ∈P and q1, q2 ∈Q. Then one can check that (P ⊗Q, [−, −]) is a Lie algebra,
+which is called the induced Lie algebra from (P, •) and (Q, ◦). In [21], the authors have extended
+this conclusion to the Lie bialgebra, and constructed some solutions of the classical Yang-Baxter
+equation in Lie algebra from solutions of YBE in perm algebra. Let (L, [−, −]) be a Lie algebra and
+r ∈L ⊗L. The classical Yang-Baxter equation in Lie algebra (L, [−, −]) is given by
+[r12, r13] + [r12, r23] + [r13, r23] = 0.
+Proposition 6.19 ([21]). Let (P, •) be a perm algebra, (Q, ◦, ω) be a quadratic pre-Lie algebra,
+and (P ⊗Q, [−, −]) be the induced Lie algebra from (P, •) and (Q, ◦). Let {e1, e2, · · · , en} be a basis
+of Q, and { f1, f2, · · · , fn} be the dual basis with respect to ω(−, −). If r = P
+i xi ⊗yi ∈P ⊗P is a
+solution of the perm algebra (P, •), then
+˜r =
+X
+i, j
+(xi ⊗ej) ⊗(yi ⊗f j)
+is a solution of the classical Yang-Baxter equation in (P ⊗Q, [−, −]).
+Thus, by Propositions 6.17 and 6.19, we have
+Proposition 6.20. Let (A, α) be a commutative averaging algebra, (M, µ, β) be a bimodule over it,
+and (Q, ◦, ω) be a quadratic pre-Lie algebra.
+(i) If deﬁne a [−, −] : (A ⊗Q) ⊗(A ⊗Q) →(A ⊗Q) by
+[a1 ⊗q1, a2 ⊗q2] = (α(a1)a2) ⊗(q1 ◦q2) −(α(a2)a1) ⊗(q2 ◦q1),
+for any a1, a2 ∈A and q1, q2 ∈Q, then (A ⊗Q, [−, −]) is a Lie algebra.
+(ii) Let {e1, e2, · · · , en} be a basis of Q, and { f1, f2, · · · , fn} be the dual basis with respect to
+ω(−, −). If Eq. (6.1) holds, each solution r = P
+i xi ⊗yi of β-YBE in (A, α) gives a solution
+˜r =
+X
+i, j
+(xi ⊗ej) ⊗(yi ⊗f j)
+of the classical Yang-Baxter equation in (A ⊗Q, [−, −]).
+Example 6.21. Let (A = k{e1, e2, e3}, α) be the 3-dimensional commutative averaging algebra given
+in Example 6.18. Then we get a perm algebra (A, •) with nonzero product e1 • e1 = e3 = e2 • e1.
+Considering quadratic pre-Lie algebra (Q = k{q1, q2}, ω), where the nonzero product is given by
+q1q2 = q1, q2q2 = q2, and ω(q1, q2) = −ω(q2, q1) = 1, ω(q1, q1) = ω(q2, q2) = 0, we obtain a
+Lie algebra (A ⊗Q, [−, −]), where the nonzero product is given by [e1 ⊗q1, e1 ⊗q2] = e2 ⊗q1,
+[e2⊗q1, e1⊗q2] = e3⊗q1, [e2⊗q2, e1⊗q2] = e3⊗q2. Moreover, by the symmetric solution r = e3⊗e3
+of the β-YBE in (A, α), we get an antisymmetric solution ˜r = (e3⊗q1)⊗(e3⊗q2)−(e3⊗q2)⊗(e3⊗q1)
+of the classical Yang-Baxter equation in (A ⊗Q, [−, −]).
+Acknowledgements.
+This work was ﬁnancially supported by National Natural Science Founda-
+tion of China (No.11771122).
+References
+[1] M. Aguiar, Pre-Poisson algebras, Lett. Math. Phys. 54 (2000), 263-277.
+[2] C. Bai, Double constructions of Frobenius algebras, Connes cocycles and their duality, J. Noncommut. Geom.
+4 (2010), 475-530.
+[3] C. Bai, L. Guo, X. Ni, O-operators on associative algebras and associative Yang-Baxter equations, Paciﬁc J.
+Math. 256 (2012), 257-289.
+[4] C. Bai, L. Guo, X. Ni, O-operators on associative algebras, associative Yang-Baxter equations and dendriform
+algebras, in Quantized Algebra and Physics, Nankai Ser. Pure Appl. Math. Theoret. Phys., Vol. 8, World Sci.
+Publ., Hackensack, NJ, 2012, 10-51.
+[5] C. Bai, L. Guo, X. Ni, O-operators on associative algebras and associative Yang-Baxter equations, Paciﬁc J.
+Math. 256 (2012), 257-289.
+AVERAGING ANTISYMMETRIC INFINITESIMAL BIALGEBRA AND PERM BIALGEBRAS
+[6] N.H. Bong, Some apparent connection between baxter and averaging operators, J. Math. Anal. Appl. 56 (1976),
+330-345.
+[7] W. Cao, An algebraic study of averaging operators, Ph.D. thesis, Rutgers University at Newark, 2000.
+[8] V. Chari, A. Pressley, A Guide to Quantum Qroups, Cambridge University Press, Cambridge, 1994.
+[9] A. Das, Controlling structures, deformations and homotopy theory for averaging algebras, arXiv:2303.17798.
+[10] A. Das Averaging operators on groups, racks and Leibniz algebras, arXiv:2403.06250.
+[11] A. Das, S, Sen, 2-term averaging L∞-algebras and non-abelian extensions of averaging Lie algebras, J. Algebra
+644 (2024), 126-151.
+[12] V.G. Drinfeld, Hamiltonian structure on the Lie groups, Lie bialgebras and the geometric sense of the classical
+Yang-Baxter equations, Soviet Math. Dokl. 27 (1983), 68-71.
+[13] J.L.B.Gamlen, J.B. Miller, Averaging and Reynolds operators on Banach algebras II. spectral properties of
+averaging operators, J. Math. Anal. Appl. 23 (1968), 183-197.
+[14] X. Gao, T. Zhang, Averaging algebras, rewriting systems and Gr¨obner-Shirshov bases, J. Algebra Appl. 17
+(2018), 1850130, 26 pp.
+[15] L. Guo, An Introduction to Rota-Baxter Algebra, International Press and Higher Education Press (China), 2012.
+[16] B. Hou, Extending structures for perm algebras and perm bialgebras, J. Algebra 649 (2024), 392-432.
+[17] J. Kamp´e de F´eriet, L'´etat actuel du probl`eme de la turbulence (I and II), La Sci. A´erienne 3 (1934), 9-34, 4
+(1935), 12-52.
+[18] J. Kamp´e de F´eriet, Introduction to the statistical theory of turbulence, correlation and spectrum, in The Institute
+of Fluid Dynamics and Applied Mathematics, Lecture Series No. 8, prepared by S.I. Pai (University of Maryland,
+1950-51).
+[19] J.L. Kelley, Averaging operators on C∞(X), Illinois J. Math. 2 (1958), 214-223.
+[20] H. Lang, Y. Sheng, Factorizable Lie Bialgebras, Quadratic Rota-Baxter Lie Algebras and Rota-Baxter Lie Bial-
+gebras, Commun. Math. Phys. 397 (2023), 763-891.
+[21] Y. Lin, P. Zhou, C. Bai, Inﬁnite-dimensional Lie bialgebras via aﬃnization of perm bialgebras and pre-Lie
+bialgebras, J. Algebra 663 (2025), 210-258.
+[22] J.B. Miller, Averaging and Reynolds operators on Banach algebra I, Representation by derivation and an-
+tiderivations, J. Math. Anal. Appl. 14 (1966), 527-548.
+[23] S.T.C. Moy, Characterizations of conditional expectation as a transformation on function spaces, Paciﬁc J.
+Math. 4 (1954), 47-63.
+[24] J. Pei, L. Guo, Averaging algebras, Schr¨oder numbers, rooted trees and operads, J. Algebra Comb. 42 (2015),
+73-109.
+[25] N. Reshetikhin, M.A. Semenov-Tian-Shansky, Quantum R-matrices and factorization problems, J. Geom. Phys.
+5 (1988), 533-550.
+[26] O. Reynolds, On the dynamic theory of incompressible viscous ﬂuids and the determination of the criterion, Phil.
+Trans. Roy. Soc. A 136 (1895), 123-164.
+[27] G.C. Rota, Reynolds operators, Proceedings of Symposia in Applied Mathematics, Vol. XVI, American Mathe-
+matical Society, Providence, R.I., 1964, pp. 70-83.
+[28] Y. Sheng, R. Tang, C. Zhu, The controling L∞-algebras, cohomology and homotopy of embedding tensors and
+Lie-Leibniz triples, Commun. Math. Phys. 386 (2021), 269-304.
+[29] Y. Sheng, Y. Wang, Quasi-triangular and factorizable antisymmetric inﬁnitesimal bialgebras, J. Algebra 628
+(2023), 415-433.
+[30] A. Triki, Extensions of positive projections and averaging operators, J. Math. Anal. 153 (1990), 486-496.
+[31] K. Wang, G, Zhou, Cohomology theory of averaging algebras, L∞-structures and homotopy averaging algebras,
+arXiv:2009.11618.
+School of Mathematics and Statistics, Henan University, Kaifeng 475004, China
+Email address: bohou1981@163.com
+School of Mathematics and Statistics, Henan University, Kaifeng 475004, China
+Email address: czp15824833068@163.com

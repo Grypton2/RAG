@@ -1,0 +1,25 @@
+# Core RAG Dependencies
+PyMuPDF==1.23.21          # PDF processing
+sentence-transformers==2.2.2   # Text embeddings
+faiss-cpu==1.7.4          # Vector search
+transformers==4.35.2      # Transformer models
+torch==2.1.1              # PyTorch
+numpy==1.24.3             # Numerical computing
+
+# Text Processing
+nltk==3.8.1               # Natural language processing
+regex==2023.10.3          # Regular expressions
+
+# LLM Interface
+ollama==0.1.7             # Local LLM interface
+
+# Development & Utilities
+pandas==2.0.3             # Data manipulation
+streamlit==1.28.1         # Web interface (optional)
+jupyter==1.0.0            # Notebooks
+matplotlib==3.7.2         # Plotting
+seaborn==0.12.2           # Statistical plotting
+
+# Logging & Monitoring
+wandb==0.16.0             # Experiment tracking (optional)
+tqdm==4.66.1              # Progress bars 
